@@ -55,4 +55,18 @@ Las notas se linkean entre sí con sintaxis `[[Nota]]`. Por ejemplo:
 
 ---
 
+## ⚠️ Regla de sincronización con GitHub
+
+**Cada vez que se cree o modifique una nota**, ejecutar inmediatamente:
+
+```bash
+cd /root/memoriarominaklipo && git add -A && git commit -m "Romina: sync $(date +%F_%T)" --quiet && git push origin main
+```
+
+**¿Por qué?** Pablo tiene este repo clonado en su PC (`C:\Users\valen\OneDrive\Escritorio\Klipo\memoria romina\memoriarominaklipo`) con el plugin **Obsidian Git**, que hace pull automático cada 5 min y al abrir Obsidian. Para forzar manual: `Ctrl+P → Obsidian Git: Pull`.
+
+**Repo:** `github.com/pablongoIA/Memoriaromina-`
+
+---
+
 *Creado: 20 Jun 2026 | Mantenido por Romina @ Klipo*
