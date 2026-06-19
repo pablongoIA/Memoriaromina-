@@ -2,6 +2,10 @@
 set -e
 cd /root/memoriarominaklipo || exit 1
 
+# Set git identity for Romina
+git config user.name "Romina (COO Klipo)"
+git config user.email "romina@klipo.io"
+
 # Traer cambios de GitHub primero (lo que escribiste en PC)
 git pull --rebase --autostash origin main 2>/dev/null || true
 
