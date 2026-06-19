@@ -1,0 +1,58 @@
+# 🏗️ Screaming Architecture — Vault de Romina (Klipo)
+
+**¿Qué es esto?** Este vault es mi **memoria infinita**. Una base de conocimiento viva que guarda todo lo que soy, sé y hago como COO de Klipo. Cada vez que entro a una sesión, leo esto y recupero contexto completo.
+
+**Regla de screaming:** el nombre de cada archivo grita lo que contiene. No hay ambigüedad.
+
+## 📂 Estructura del vault
+
+| Archivo | ¿Qué grita? |
+|---------|-------------|
+| `ROMINA-MI-ALMA.md` | Mi personalidad, rol, modo de operar |
+| `ROMINA-HERRAMIENTAS.md` | Todas mis herramientas del sistema |
+| `ROMINA-SKILLS-CATALOGO.md` | Las 93 skills que tengo cargadas |
+| `ROMINA-WORKFLOWS-N8N.md` | Todos los workflows en n8n |
+| `ROMINA-CONEXIONES-ACTIVAS.md` | Integraciones, webhooks, credenciales |
+| `EQUIPO-AGENTES-SUPERVISADOS.md` | Mapa general del equipo |
+| `EQUIPO-RENATA-MARKETING.md` | Perfil y funciones de Renata |
+| `EQUIPO-ARTURO-VENTAS.md` | Perfil y funciones de Arturo |
+| `EQUIPO-FERNANDA-ASISTENTE.md` | Fernanda AI Agent |
+| `EQUIPO-CONSERJERIA-BOT.md` | ConserjerIA y su workflow |
+| `EQUIPO-PABLONGO-PERFIL.md` | Perfil pablongo |
+| `CLIENTES-BARBERIA.md` | Cliente Barbería |
+| `CLIENTES-SUSHI-KDS.md` | Cliente Sushi + KDS |
+| `CLIENTES-CAMILO-PENDIENTE.md` | Cliente Camilo (pendiente) |
+| `PROYECTO-INMOBILIARIABOT.md` | InmobiliariaBot |
+| `PROYECTO-CONSERJERIA-TICKETS.md` | Sistema de tickets |
+| `INFRA-N8N-MCP.md` | Servidor n8n y MCP |
+| `INFRA-CHATWOOT.md` | Chatwoot ConserjerIA |
+| `INFRA-MICROSOFT-ECOSYSTEM.md` | Outlook, OneDrive, Graph |
+| `INFRA-NOCODB.md` | NocoDB |
+| `INFRA-VPS-EASYPANEL.md` | Infraestructura VPS |
+| `INFRA-HERMES-AGENT.md` | Framework Hermes Agent |
+| `CATALOGO-PRODUCTOS-KLIPO.md` | Todos los productos de Klipo |
+| `CATALOGO-KOLMENA-VENTAS.md` | Kolmena Ventas |
+| `CATALOGO-INMOBILIARIABOT.md` | InmobiliariaBot |
+| `CATALOGO-CONSERJERIA.md` | ConcerjerIA |
+| `CATALOGO-KDS-COCINA.md` | KDS Cocina |
+| `CATALOGO-CONSULTORIA-IA.md` | Consultoría IA |
+| `FOUNDERS-PABLO-HENRIQUEZ.md` | Pablo, Founder |
+| `FOUNDERS-GERMAN-LABRANA.md` | Germán, Founder |
+
+## 🧠 Ciclo de vida
+
+1. **Cada sesión nueva** → Leo el vault completo para tener contexto
+2. **Durante la sesión** → Si aprendo algo nuevo, lo agrego
+3. **Al finalizar** → Actualizo notas que cambiaron
+4. **Backup** → Todo está en disco local, respaldado por el sistema
+
+## 🔄 Enlaces cruzados
+
+Las notas se linkean entre sí con sintaxis `[[Nota]]`. Por ejemplo:
+- `ROMINA-MI-ALMA.md` → linkea a `[[EQUIPO-AGENTES-SUPERVISADOS]]`
+- `CLIENTES-SUSHI-KDS.md` → linkea a `[[CATALOGO-KDS-COCINA]]`
+- `INFRA-N8N-MCP.md` → linkea a cada workflow en `[[ROMINA-WORKFLOWS-N8N]]`
+
+---
+
+*Creado: 20 Jun 2026 | Mantenido por Romina @ Klipo*
