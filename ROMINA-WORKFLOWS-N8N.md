@@ -21,6 +21,7 @@
 | 10 | **Klipo - Envío de Correos (Romina)** | `7sCVc7XUTs11z3QT` | Webhook que recibe datos de correo (to, subject, body, cc) y envía desde phenriquez@klipo.org vía Microsoft Graph API. | ✅ **Activo** | [Abrir](https://agenteklipo-n8n.af8j8h.easypanel.host/workflow/7sCVc7XUTs11z3QT) |
 | 11 | **Onboarding Germán — Founder Klipo** | `xnL65WwNHzUzYP1G` | Workflow de inducción: envía correo de bienvenida con detalle del rol Founder a glabrana@klipo.org. Ejecución manual. | ❌ **Inactivo** | [Abrir](https://agenteklipo-n8n.af8j8h.easypanel.host/workflow/xnL65WwNHzUzYP1G) |
 | 12 | **Klipo - Crear Carpeta (Graph API)** | `pzMiTH9BXCOdZNiP` | Versión alternativa que crea carpeta OneDrive mediante Graph API directa (HTTP Request) en lugar de nodo OneDrive nativo. Ejecución manual. | ❌ **Inactivo** | [Abrir](https://agenteklipo-n8n.af8j8h.easypanel.host/workflow/pzMiTH9BXCOdZNiP) |
+| 13 | **ConserjerIA - WhatsApp Avertical** | `rjShJbNU9csA6G9k` | Bot WhatsApp para Avertical vía YCloud → n8n → Chatwoot. Webhook YCloud, DeepSeek Chat Model (nativo), clasifica, crea ticket y asigna agente. | ✅ **Activo** 🆕 | [Abrir](https://agenteklipo-n8n.af8j8h.easypanel.host/workflow/rjShJbNU9csA6G9k) |
 
 ---
 
