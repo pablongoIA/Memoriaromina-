@@ -19,11 +19,13 @@ curl -H "api_access_token: Ji7ECLFVed41UuvyRVAMcRVj" \
 
 ## 📬 Inboxes Configurados
 
-| **Inbox** | Tipo | Detalle |
-||---|---|---|
-| **Correo** | Email | `phenriquez@klipo.org` |
-| **Telegram** | Telegram Bot | `@atencionAbot` |
-| **WhatsApp Avertical** | WhatsApp (YCloud webhook → n8n) | Recién agregado — ver [[INFRA-YCLOUD-WHATSAPP]] |
+| Inbox | ID | Tipo | Detalle | Estado |
+|-------|----|------|---------|--------|
+| **ConserjerIA Correo Klipo** | #4 | Email | `phenriquez@klipo.org` — outlook.office365.com:993 (IMAP) / smtp.office365.com:587 (SMTP) | ✅ IMAP+SMTP activo |
+| **ConserjerIA Telegram** | #2 | Telegram | Bot `@atencionAbot` | ✅ Activo |
+| **ConserjerIA WhatsApp Avertical** | #3 | API | YCloud webhook → n8n → ticket en Chatwoot | ✅ Activo |
+
+> El inbox #1 original fue eliminado y recreado como #4 con credenciales IMAP/SMTP completas (25 Jun 2026).
 
 ## 🔌 MCP Chatwoot (Local)
 
