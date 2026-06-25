@@ -22,6 +22,7 @@ ConserjerIA opera actualmente con **2 inboxes activos**:
 |-------|------|---------|--------|
 | 📧 **Correo Klipo** | IMAP/SMTP | `phenriquez@klipo.org` — consultas entrantes vía email | ✅ Activo |
 | 🤖 **Telegram ConserjerIA** | Chatwoot Telegram | Bot [@atencionAbot](https://t.me/atencionAbot) — consultas vía mensajería instantánea | ✅ Activo |
+| 💬 **WhatsApp Avertical** | YCloud webhook → n8n → Chatwoot | Número de WhatsApp de Avertical, gestionado vía YCloud API | ✅ Activo |
 
 ### Flujo por Inbox
 
@@ -31,6 +32,9 @@ ConserjerIA opera actualmente con **2 inboxes activos**:
 
 🤖 Telegram (@atencionAbot)
     → Chatwoot Widget → ConserjerIA Classifier → DeepSeek clasifica → Deriva a departamento
+
+💬 WhatsApp (vía YCloud API)
+    → YCloud webhook → n8n workflow → Chatwoot → ConserjerIA Classifier → DeepSeek clasifica → Deriva a departamento
 ```
 
 ---
@@ -143,10 +147,11 @@ Cliente envía consulta
 
 ---
 
-## Enlaces Relacionados
+## 🔗 Enlaces Relacionados
 
 - [[EQUIPO-AGENTES-SUPERVISADOS]] — Equipo de agentes IA supervisados por Romina
 - [[ROMINA-WORKFLOWS-N8N]] — Todos los workflows n8n de Romina
+- [[INFRA-YCLOUD-WHATSAPP]] — WhatsApp Cloud API + YCloud (configuración, restricciones, alternativas móvil)
 
 ---
 

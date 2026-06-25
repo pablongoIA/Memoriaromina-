@@ -28,6 +28,7 @@
 | `INFRA-CHATWOOT.md` | Chatwoot ConserjerIA |
 | `INFRA-MICROSOFT-ECOSYSTEM.md` | Outlook, OneDrive, Graph |
 | `INFRA-NOCODB.md` | NocoDB |
+| `INFRA-YCLOUD-WHATSAPP.md` | WhatsApp Cloud API + YCloud — configuración, restricciones y alternativas móvil |
 | `INFRA-VPS-EASYPANEL.md` | Infraestructura VPS |
 | `INFRA-HERMES-AGENT.md` | Framework Hermes Agent |
 | `CATALOGO-PRODUCTOS-KLIPO.md` | Todos los productos de Klipo |

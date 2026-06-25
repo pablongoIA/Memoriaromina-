@@ -19,10 +19,11 @@ curl -H "api_access_token: Ji7ECLFVed41UuvyRVAMcRVj" \
 
 ## 📬 Inboxes Configurados
 
-| Inbox | Tipo | Detalle |
-|---|---|---|
+| **Inbox** | Tipo | Detalle |
+||---|---|---|
 | **Correo** | Email | `phenriquez@klipo.org` |
 | **Telegram** | Telegram Bot | `@atencionAbot` |
+| **WhatsApp Avertical** | WhatsApp (YCloud webhook → n8n) | Recién agregado — ver [[INFRA-YCLOUD-WHATSAPP]] |
 
 ## 🔌 MCP Chatwoot (Local)
 
@@ -94,3 +95,4 @@ sk-41e009600ce542f68090350eb163218e
 
 - **INFRA-N8N-MCP.md** — Documentación del servidor n8n que aloja el Workflow Classifier
 - **INFRA-NOCODB.md** — Tabla de tickets persistida por `ConcerjerIA - Tickets`
+- **INFRA-YCLOUD-WHATSAPP.md** — WhatsApp Cloud API + YCloud (configuración del webhook y alternativas móvil)
