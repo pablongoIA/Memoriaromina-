@@ -29,8 +29,8 @@
 
 | Métrica | Total |
 |---------|-------|
-| **Workflows totales** | **12** |
-| **Activos** | **10** |
+| **Workflows totales** | **13** |
+| **Activos** | **11** |
 | **Inactivos** | **2** |
 | **Triggers webhook** | 8 |
 | **Triggers manual** | 3 |
