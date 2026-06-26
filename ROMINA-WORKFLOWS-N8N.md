@@ -57,3 +57,11 @@
 - **Klipo - Envío de Correos** actualmente envía desde phenriquez@klipo.org. Pendiente crear credencial dedicada para romina@klipo.org.
 - **Klipo - Crear Carpeta (Graph API)** fue reemplazada por la versión con nodos OneDrive nativos (x9DV6xSwdc1LyYF4).
 - **Onboarding Germán** está inactivo porque el proceso de inducción ya fue completado.
+
+---
+
+## 🔗 Enlaces del vault
+
+- [[INFRA-HUMANIZACION-CHATBOTS]] — Norma general de humanización: buffer + delay y respuesta encadenada
+- [[INFRA-N8N-MCP]] — Servidor n8n y configuración MCP
+- [[ROMINA-MI-ALMA]] — Perfil de Romina

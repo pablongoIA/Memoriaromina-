@@ -81,3 +81,4 @@ hermes config set mcp_servers.n8n.headers.Authorization "Bearer <token>"
 
 - **INFRA-CHATWOOT.md** — `ConserjerIA - Chatwoot Classifier` se conecta al webhook de Chatwoot
 - **INFRA-NOCODB.md** — `ConcerjerIA - Tickets` escribe/lee en NocoDB (tabla `m4ngafp01hp6tox`)
+- **INFRA-HUMANIZACION-CHATBOTS.md** — Norma general: buffer + delay y respuesta encadenada para todos los chatbots

@@ -31,6 +31,7 @@
 | `INFRA-YCLOUD-WHATSAPP.md` | WhatsApp Cloud API + YCloud — configuración, restricciones y alternativas móvil |
 | `INFRA-VPS-EASYPANEL.md` | Infraestructura VPS |
 | `INFRA-HERMES-AGENT.md` | Framework Hermes Agent |
+| `INFRA-HUMANIZACION-CHATBOTS.md` | Norma general de humanización para todos los chatbots |
 | `CATALOGO-PRODUCTOS-KLIPO.md` | Todos los productos de Klipo |
 | `CATALOGO-KOLMENA-VENTAS.md` | Kolmena Ventas |
 | `CATALOGO-INMOBILIARIABOT.md` | InmobiliariaBot |
