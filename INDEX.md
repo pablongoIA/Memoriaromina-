@@ -73,6 +73,15 @@
 
 ---
 
+## 📱 Marketing
+
+| Archivo | Descripción |
+|---------|-------------|
+| [📋 MARKETING-PLANNER-30DIAS.md](./MARKETING-PLANNER-30DIAS.md) | Planner 30 días — tareas de marketing, ventas y founders con asignación por persona |
+| [📢 MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md](./MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md) | Campaña "Tu negocio funciona solo" — 3 posts completos (copy + brief visual) |
+
+---
+
 ## 👑 Founders
 
 | Archivo | Descripción |
@@ -86,8 +95,8 @@
 
 | Métrica | Valor |
 |---------|-------|
-| 📄 Archivos totales | **31** (incluyendo este índice) |
-| 🗂️ Categorías | **7** (Romina, Equipo, Clientes, Proyectos, Infraestructura, Catálogo, Founders) |
+| 📄 Archivos totales | **33** (incluyendo este índice) |
+| 🗂️ Categorías | **8** (Romina, Equipo, Clientes, Proyectos, Infraestructura, Catálogo, Marketing, Founders) |
 | 👥 Miembros del equipo | **6** fichas de perfil |
 | 🤝 Clientes activos | **3** |
 | 📦 Productos en catálogo | **6** |
