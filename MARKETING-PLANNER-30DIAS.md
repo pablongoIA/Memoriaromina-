@@ -1,249 +1,203 @@
-# 📋 Klipo Marketing — Planner 30 Días
+# 📋 Klipo — Plan 30 Días · Lista Maestra
 
 > **Objetivo:** De 0 a ventas en 30 días. Julio 2026.
-> **Coordinadora:** Romina (COO)
+> **Actores:** Pablo (Founder Técnico) · Germán (Founder Comercial) · Valentina + Renata (Marketing) · Romina (COO)
+> **Arturo:** ❌ No se activa aún
 > **Actualizado:** 30 Jun 2026
-> **Frecuencia de revisión:** Viernes de cada semana — Romina reporta a founders
 
 ---
 
-## 👥 Responsables y Contacto
+## 👥 Actores
 
-| Persona | Rol | Contacto | Perfil |
-|---------|-----|----------|--------|
-| **Valentina VMun** | Marketing (humana) | `vmunita@klipo.org` · Telegram: `8023454280` | Ejecución de contenido, diseño, publicación |
-| **Renata** | Marketing (AI Agent) | `@renataklipobot` · Grupo Klipo MKT | Estrategia, copy, analítica |
-| **Germán Labrana** | Founder (Comercial) | `glabrana@klipo.org` · Telegram: `43383762` | Outreach, partnerships, cierre |
-| **Pablo Henríquez** | Founder (Técnico) | DM directo | Landing, pagos, infraestructura |
-| **Arturo Ventas** | Ventas (AI Agent) | Perfil `arturo-ventas` (detenido — reactivar S1) | Prospección, seguimiento, cotizaciones |
-| **Romina** | COO | Este chat | Coordinación, reportes, supervisión |
+| Actor | Tipo | Rol | Contacto |
+|-------|------|-----|----------|
+| **Pablo** | Humano | Founder Técnico — landing, pagos, infraestructura, automatización | DM directo |
+| **Germán** | Humano | Founder Comercial — outreach, demos, cierre, partnerships | `glabrana@klipo.org` |
+| **Valentina + Renata** | Humana + AI | Unidad de Marketing — Valentina ejecuta (diseño, publicación, video), Renata crea (copy, estrategia, lead magnets) | `vmunita@klipo.org` · Grupo Klipo MKT |
+| **Romina** | AI (COO) | Coordinación, reportes, seguimiento de leads, métricas. Apoya a la unidad de Marketing | Este chat |
 
 ---
 
-## 📊 Semana 1: FUNDACIÓN (Jul 1-7)
-> **Meta:** Landing operativa + pagos listos + equipo activo
+## 🔴 SEMANA 1: FUNDACIÓN (Jul 1-7)
 
-### 🎨 Valentina — Marketing · `vmunita@klipo.org`
+### Pablo
+| # | Tarea | Estado |
+|---|-------|--------|
+| P1 | Configurar pasarela de pago — Flow, MercadoPago o Stripe | ⬜ |
+| P2 | Activar landing klipo.io con formulario de diagnóstico gratis | ⬜ |
+| P3 | Integrar formulario → Chatwoot (lead entrante crea conversación) | ⬜ |
+| P4 | Conectar dominio klipo.io a Microsoft Clarity (heatmaps) | ⬜ |
 
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Publicar Post 1** — "Tu negocio funciona solo" (imagen única) en Instagram + Facebook + TikTok | 🔥 Alta | Mié 2 Jul | ⬜ |
-| 2 | **Crear/optimizar perfil LinkedIn Klipo** — logo, banner, descripción "Quiénes somos" | 🔥 Alta | Jue 3 Jul | ⬜ |
-| 3 | **Brief visual para landing klipo.io** — banners hero, secciones, CTAs | 🔥 Alta | Vie 4 Jul | ⬜ |
-| 4 | **Diseñar assets de testimonios** — quotes visuales de Barbería + Sushi (pedir permiso a Pablo) | 🟡 Media | Vie 4 Jul | ⬜ |
-| 5 | **Preparar carpeta de assets en OneDrive** — logos, banners, fotos para todo el equipo | 🟡 Media | Vie 4 Jul | ⬜ |
+### Germán
+| # | Tarea | Estado |
+|---|-------|--------|
+| G1 | Contactar a Camilo — WhatsApp/llamada, agendar reunión esta semana | ⬜ |
+| G2 | Definir 3 canales de partnership potenciales (cámaras, gremios, asociaciones) | ⬜ |
+| G3 | Mapear 10 prospectos ideales — 5 Chile + 5 Bolivia (nombre, rubro, contacto) | ⬜ |
 
-### 🤖 Renata — Marketing AI Agent
+### Valentina + Renata · Unidad Marketing
+| # | Tarea | Quién | Estado |
+|---|-------|-------|--------|
+| M1 | Redactar copy completo para landing page klipo.io | Renata | ⬜ |
+| M2 | Publicar Post 1 — "Tu negocio funciona solo" en Instagram + Facebook + TikTok | Valentina | ⬜ |
+| M3 | Crear/optimizar perfil LinkedIn Klipo — logo, banner, descripción | Valentina | ⬜ |
+| M4 | Brief visual para landing klipo.io — banners hero, secciones, CTAs | Valentina | ⬜ |
+| M5 | Redactar 3 posts LinkedIn — tono autoridad B2B | Renata | ⬜ |
+| M6 | Preparar Post 2 (Carrusel 4 slides) para publicación S2 | Renata | ⬜ |
+| M7 | Diseñar assets de testimonios — quotes visuales Barbería + Sushi | Valentina | ⬜ |
+| M8 | Carpeta de assets en OneDrive — logos, banners, fotos para el equipo | Valentina | ⬜ |
 
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Redactar copy completo para landing page klipo.io | Jue 3 Jul | ⬜ |
-| 2 | Redactar 3 posts LinkedIn — tono autoridad B2B | Vie 4 Jul | ⬜ |
-| 3 | Preparar Post 2 (Carrusel 4 slides) para publicación S2 | Vie 4 Jul | ⬜ |
-
-### 👑 Germán — Founder Comercial
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Contactar a Camilo** — WhatsApp/llamada, agendar reunión | 🔥 Alta | Mar 1 Jul | ⬜ |
-| 2 | **Definir 3 canales de partnership** — ¿cámaras de comercio? ¿gremios? ¿asociaciones? | 🟡 Media | Jue 3 Jul | ⬜ |
-| 3 | **Mapear 10 prospectos** (5 Chile + 5 Bolivia) — nombres, rubro, contacto | 🟡 Media | Vie 4 Jul | ⬜ |
-
-### 👑 Pablo — Founder Técnico
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Configurar pasarela de pago** — Flow, MercadoPago o Stripe | 🔥 Crítica | Mié 2 Jul | ⬜ |
-| 2 | **Activar landing klipo.io** — formulario de diagnóstico gratis funcional | 🔥 Crítica | Vie 4 Jul | ⬜ |
-| 3 | **Integrar formulario → Chatwoot** — lead entrante crea conversación automática | 🔥 Alta | Vie 4 Jul | ⬜ |
-| 4 | **Reactivar perfil Arturo Ventas** — `hermes profile start arturo-ventas` | 🔥 Alta | Mar 1 Jul | ⬜ |
-
-### 🧠 Romina — COO
-
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Verificar que Arturo responde y procesa leads | Mar 1 Jul | ⬜ |
-| 2 | Test de funnel completo | Vie 4 Jul | ⬜ |
-| 3 | Reporte de cierre S1 a founders | Vie 4 Jul | ⬜ |
+### Romina
+| # | Tarea | Estado |
+|---|-------|--------|
+| RO1 | Apoyar a unidad Marketing — revisar copy de Renata, brief de Valentina | ⬜ |
+| RO2 | Test de funnel completo — formulario → notificación → lead creado (viernes) | ⬜ |
+| RO3 | Reporte cierre S1 a founders | ⬜ |
 
 ---
 
-## 📊 Semana 2: CONTENIDO (Jul 8-14)
-> **Meta:** 3 posts publicados + LinkedIn activo + primeros leads
+## 🟡 SEMANA 2: CONTENIDO (Jul 8-14)
 
-### 🎨 Valentina
+### Pablo
+| # | Tarea | Estado |
+|---|-------|--------|
+| P5 | Testear funnel completo end-to-end con lead real de prueba | ⬜ |
+| P6 | Crear templates WhatsApp Business — mensajes automáticos de respuesta | ⬜ |
+| P7 | Grabar demo de Kolmena Ventas — 3-5 min para enviar a prospectos | ⬜ |
 
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Publicar Carrusel (Post 2)** — Instagram + Facebook + TikTok | 🔥 Alta | Mar 8 Jul | ⬜ |
-| 2 | **Publicar 2 posts LinkedIn** (copy de Renata) | 🔥 Alta | Mié 9 + Vie 11 Jul | ⬜ |
-| 3 | **Grabar/editar Video Stories (Post 3)** — 18 seg, kinetic typography en CapCut/Canva | 🟡 Media | Vie 11 Jul | ⬜ |
-| 4 | **Diseñar assets para anuncios** — 3 variantes de ad creative (Google/Facebook Ads) | 🟢 Baja | Vie 11 Jul | ⬜ |
-| 5 | **Interactuar en LinkedIn** — 30 min/día comentando en posts del target | 🟡 Media | Diario | ⬜ |
+### Germán
+| # | Tarea | Estado |
+|---|-------|--------|
+| G4 | Enviar propuesta formal a Camilo (si ya hubo reunión S1) | ⬜ |
+| G5 | Iniciar outreach a 5 prospectos Chile — llamada/WhatsApp personal | ⬜ |
+| G6 | Contactar 1 partner potencial — primera reunión exploratoria | ⬜ |
 
-### 🤖 Renata
+### Valentina + Renata · Unidad Marketing
+| # | Tarea | Quién | Estado |
+|---|-------|-------|--------|
+| M9 | Redactar caso de éxito Barbería — problema → solución → resultados | Renata | ⬜ |
+| M10 | Redactar caso de éxito Sushi + KDS con datos reales | Renata | ⬜ |
+| M11 | Publicar Carrusel (Post 2) — Instagram + Facebook + TikTok | Valentina | ⬜ |
+| M12 | Publicar 2 posts LinkedIn usando copy de Renata | Valentina | ⬜ |
+| M13 | Grabar/editar Video Stories (Post 3) — 18 seg, kinetic typography en CapCut/Canva | Valentina | ⬜ |
+| M14 | Diseñar 3 variantes de ad creative para Google/Facebook Ads | Valentina | ⬜ |
+| M15 | Interactuar en LinkedIn — 30 min/día comentando en posts del target | Valentina | ⬜ |
+| M16 | Plan de contenido Semana 3 — 3 posts + 2 LinkedIn + 1 video | Renata | ⬜ |
+| M17 | Redactar 3 templates de email: post-demo, post-diagnóstico, follow-up | Renata | ⬜ |
 
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Redactar caso de éxito Barbería — problema → solución → resultados | Mar 8 Jul | ⬜ |
-| 2 | Redactar caso de éxito Sushi + KDS (pedir datos reales a Pablo) | Mié 9 Jul | ⬜ |
-| 3 | Plan de contenido Semana 3 — 3 posts + 2 LinkedIn + 1 video | Vie 11 Jul | ⬜ |
-| 4 | Redactar emails de seguimiento — 3 templates (post-demo, post-diagnóstico, follow-up) | Vie 11 Jul | ⬜ |
-
-### 👑 Germán
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Cerrar propuesta con Camilo** — enviar cotización formal | 🔥 Alta | Mar 8 Jul | ⬜ |
-| 2 | **Iniciar outreach a 5 prospectos Chile** — llamada/WhatsApp personal | 🔥 Alta | Mié 9 Jul | ⬜ |
-| 3 | **Contactar 1 partner potencial** — primera reunión exploratoria | 🟡 Media | Jue 10 Jul | ⬜ |
-
-### 👑 Pablo
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Testear funnel completo** — formulario → notificación → asignación → seguimiento | 🔥 Alta | Mar 8 Jul | ⬜ |
-| 2 | **Conectar klipo.io a Microsoft Clarity** — heatmaps, grabaciones | 🟡 Media | Mié 9 Jul | ⬜ |
-| 3 | **Crear templates WhatsApp Business** — mensajes automáticos de respuesta | 🟡 Media | Jue 10 Jul | ⬜ |
-
-### 🧠 Romina
-
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Monitorear métricas — visitas, formularios, leads | Diario | ⬜ |
-| 2 | Verificar Arturo procesa leads reales | Mié 9 Jul | ⬜ |
-| 3 | Reporte de cierre S2 a founders | Vie 11 Jul | ⬜ |
+### Romina
+| # | Tarea | Estado |
+|---|-------|--------|
+| RO4 | Apoyar a unidad Marketing — revisar casos de éxito, templates email | ⬜ |
+| RO5 | Monitorear métricas — visitas landing, formularios enviados, leads creados | ⬜ |
+| RO6 | Hacer seguimiento a leads entrantes — respuesta en < 4h | ⬜ |
+| RO7 | Reporte cierre S2 a founders con primeras métricas | ⬜ |
 
 ---
 
-## 📊 Semana 3: PROSPECCIÓN (Jul 15-21)
-> **Meta:** Pipeline con 10+ leads · Demos agendadas · Video publicado
+## 🟠 SEMANA 3: PROSPECCIÓN (Jul 15-21)
 
-### 🎨 Valentina
+### Pablo
+| # | Tarea | Estado |
+|---|-------|--------|
+| P8 | Optimizar landing según datos de Clarity — eliminar puntos de fricción | ⬜ |
+| P9 | Automatizar recordatorio de seguimiento en n8n — lead 48h sin respuesta → alerta | ⬜ |
+| P10 | Preparar template de contrato/propuesta formal para cierres | ⬜ |
 
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Publicar Video Stories (Post 3)** — Instagram Reels + TikTok + YouTube Shorts | 🔥 Alta | Mar 15 Jul | ⬜ |
-| 2 | **Publicar 2 posts LinkedIn** | 🟡 Media | Mié 16 + Vie 18 Jul | ⬜ |
-| 3 | **Publicar 1 post orgánico adicional** — formato "pregunta" para engagement | 🟡 Media | Jue 17 Jul | ⬜ |
-| 4 | **Diseñar lead magnet** — "Checklist: 5 automatizaciones que toda pyme necesita" (contenido de Renata) | 🟡 Media | Vie 18 Jul | ⬜ |
+### Germán
+| # | Tarea | Estado |
+|---|-------|--------|
+| G7 | Outreach a 5 prospectos Bolivia — WhatsApp/llamada | ⬜ |
+| G8 | Hacer 3 demos a prospectos calificados de semanas 1-2 | ⬜ |
+| G9 | Enviar cotizaciones post-demo (máximo 24h después) | ⬜ |
+| G10 | Seguimiento a partnership iniciado — avanzar o descartar | ⬜ |
 
-### 🤖 Renata
+### Valentina + Renata · Unidad Marketing
+| # | Tarea | Quién | Estado |
+|---|-------|-------|--------|
+| M18 | Crear lead magnet — "Checklist: 5 automatizaciones que toda pyme necesita" (PDF) | Renata | ⬜ |
+| M19 | Redactar guión para video demo de Kolmena Ventas (3-5 min) | Renata | ⬜ |
+| M20 | Publicar Video Stories (Post 3) — Instagram Reels + TikTok + YouTube Shorts | Valentina | ⬜ |
+| M21 | Publicar 2 posts LinkedIn | Valentina | ⬜ |
+| M22 | Publicar 1 post orgánico adicional — formato "pregunta" para engagement | Valentina | ⬜ |
+| M23 | Diseñar lead magnet visual — checklist diseñada (contenido de Renata) | Valentina | ⬜ |
+| M24 | Plan de contenido Semana 4 | Renata | ⬜ |
 
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Crear lead magnet — "Checklist: 5 automatizaciones" (PDF descargable) | Mar 15 Jul | ⬜ |
-| 2 | Redactar guión para video demo de Kolmena Ventas (3-5 min) | Mié 16 Jul | ⬜ |
-| 3 | Plan de contenido Semana 4 | Vie 18 Jul | ⬜ |
-
-### 👑 Germán
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Outreach a 5 prospectos Bolivia** — WhatsApp/llamada | 🔥 Alta | Mar 15 Jul | ⬜ |
-| 2 | **Hacer 3 demos** a prospectos calificados | 🔥 Crítica | Jue 17 Jul | ⬜ |
-| 3 | **Seguimiento a partnership** — avanzar o descartar | 🟡 Media | Vie 18 Jul | ⬜ |
-
-### 👑 Pablo
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Grabar demo de Kolmena Ventas** — 3-5 min, enviar a prospectos | 🔥 Alta | Mar 15 Jul | ⬜ |
-| 2 | **Optimizar landing según Clarity** — eliminar puntos de fricción | 🟡 Media | Mié 16 Jul | ⬜ |
-| 3 | **Automatizar recordatorio de seguimiento** — n8n: lead sin respuesta en 48h → notificar a Arturo | 🟡 Media | Jue 17 Jul | ⬜ |
-
-### 🧠 Romina
-
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Pipeline review — cuántos leads, etapa, bottleneck | Mié 16 Jul | ⬜ |
-| 2 | Reporte de cierre S3 — pipeline completo + métricas | Vie 18 Jul | ⬜ |
+### Romina
+| # | Tarea | Estado |
+|---|-------|--------|
+| RO8 | Apoyar a unidad Marketing — revisar lead magnet, guión demo | ⬜ |
+| RO9 | Pipeline review — cuántos leads, en qué etapa, dónde está el bottleneck | ⬜ |
+| RO10 | Seguimiento a leads — asegurar que ningún lead pase 48h sin contacto | ⬜ |
+| RO11 | Reporte cierre S3 — pipeline completo + métricas + proyección cierre | ⬜ |
 
 ---
 
-## 📊 Semana 4: CIERRE (Jul 22-28)
-> **Meta:** 1-2 clientes nuevos cerrados · Sistema funcionando · Ajustes finales
+## 🟢 SEMANA 4: CIERRE (Jul 22-28)
 
-### 🎨 Valentina
+### Pablo
+| # | Tarea | Estado |
+|---|-------|--------|
+| P11 | Ajustar pricing según feedback real del mercado — ¿$60K/$300K? | ⬜ |
+| P12 | Automatizar onboarding de cliente nuevo — checklist + workflow n8n | ⬜ |
+| P13 | Evaluar anuncios pagados — Google Ads / Facebook Ads para Mes 2 | ⬜ |
 
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Publicar caso de éxito** — primer cliente cerrado (o Barbería/Sushi si no hay nuevo) | 🔥 Alta | Mar 22 Jul | ⬜ |
-| 2 | **Publicar 1 post en LinkedIn** + interactuar | 🟡 Media | Mié 23 Jul | ⬜ |
-| 3 | **Reporte de métricas de contenido** — engagement, alcance, clicks, conversiones | 🟡 Media | Vie 25 Jul | ⬜ |
-| 4 | **Preparar assets para Mes 2** — siguientes campañas | 🟢 Baja | Vie 25 Jul | ⬜ |
+### Germán
+| # | Tarea | Estado |
+|---|-------|--------|
+| G11 | Cerrar 1-2 clientes — prioridad absoluta de la semana | ⬜ |
+| G12 | Definir plan Q3 — metas, verticales, geografías (Jul-Ago-Sep) | ⬜ |
+| G13 | Evaluar búsqueda de socio comercial — ¿avanzó? ¿pivotar? | ⬜ |
 
-### 🤖 Renata
+### Valentina + Renata · Unidad Marketing
+| # | Tarea | Quién | Estado |
+|---|-------|-------|--------|
+| M25 | Analizar qué contenido funcionó mejor — datos para iterar Mes 2 | Renata | ⬜ |
+| M26 | Plan de contenido Mes 2 completo — 4 semanas | Renata | ⬜ |
+| M27 | Preparar guión para webinar/capacitación gratuita — lead magnet avanzado | Renata | ⬜ |
+| M28 | Publicar caso de éxito — primer cliente cerrado (o Barbería/Sushi) | Valentina | ⬜ |
+| M29 | Publicar 1 post LinkedIn + interactuar con comunidad | Valentina | ⬜ |
+| M30 | Reporte de métricas de contenido del mes — engagement, alcance, clicks, conversiones | Valentina | ⬜ |
+| M31 | Preparar assets para Mes 2 — siguientes campañas | Valentina | ⬜ |
 
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Analizar qué contenido funcionó mejor — datos para iterar | Mar 22 Jul | ⬜ |
-| 2 | Plan de contenido Mes 2 — 4 semanas | Jue 24 Jul | ⬜ |
-| 3 | Preparar guión para webinar/capacitación gratuita — lead magnet avanzado | Vie 25 Jul | ⬜ |
-
-### 👑 Germán
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Cerrar 1-2 clientes** — prioridad absoluta | 🔥 Crítica | Vie 25 Jul | ⬜ |
-| 2 | **Definir plan Q3** — metas, verticales, geografías (Jul-Ago-Sep) | 🟡 Media | Vie 25 Jul | ⬜ |
-| 3 | **Evaluar búsqueda de socio comercial** — ¿avanzó? ¿pivotar? | 🟡 Media | Vie 25 Jul | ⬜ |
-
-### 👑 Pablo
-
-| # | Tarea | Prioridad | Deadline | Estado |
-|---|-------|-----------|----------|--------|
-| 1 | **Ajustar pricing según feedback real** — ¿$60K/$300K tienen sentido? | 🔥 Alta | Mar 22 Jul | ⬜ |
-| 2 | **Preparar template de contrato/propuesta** — documento formal para cierres | 🟡 Media | Mié 23 Jul | ⬜ |
-| 3 | **Automatizar onboarding de cliente nuevo** — checklist + workflow n8n | 🟡 Media | Jue 24 Jul | ⬜ |
-| 4 | **Evaluar anuncios pagados** — Google Ads / Facebook Ads para Mes 2 | 🟡 Media | Vie 25 Jul | ⬜ |
-
-### 🧠 Romina
-
-| # | Tarea | Deadline | Estado |
-|---|-------|----------|--------|
-| 1 | Reporte de cierre de mes — leads, pipeline, cierres, ingresos, aprendizajes | Vie 25 Jul | ⬜ |
-| 2 | Ajustes al plan Mes 2 — basado en resultados reales | Vie 25 Jul | ⬜ |
+### Romina
+| # | Tarea | Estado |
+|---|-------|--------|
+| RO12 | Apoyar a unidad Marketing — revisar plan Mes 2, guión webinar | ⬜ |
+| RO13 | Reporte de cierre de mes — leads totales, pipeline, cierres, ingresos, aprendizajes | ⬜ |
+| RO14 | Ajustes al plan Mes 2 basado en resultados reales | ⬜ |
+| RO15 | Retrospectiva con founders — qué funcionó, qué no, qué cambiar | ⬜ |
 
 ---
 
-## 🏷️ Leyenda de Estados
+## 📊 Resumen
 
-| Símbolo | Significado |
-|---------|-------------|
-| ⬜ | Pendiente — sin empezar |
-| 🔄 | En progreso |
-| ✅ | Completado |
-| ❌ | Cancelado / Bloqueado |
-| ⏳ | En espera (depende de otro) |
+| Persona | Total | S1 | S2 | S3 | S4 |
+|---------|-------|----|----|----|-----|
+| Pablo | 13 | 4 | 3 | 3 | 3 |
+| Germán | 13 | 3 | 3 | 4 | 3 |
+| Valentina + Renata | 31 | 8 | 9 | 7 | 7 |
+| Romina | 15 | 3 | 4 | 4 | 4 |
+| **TOTAL** | **72** | **18** | **19** | **18** | **17** |
 
 ---
 
-## 📈 KPIs del Planner
+## 🏷️ Leyenda
 
-| KPI | Meta Semana 4 | Responsable de medir |
-|-----|---------------|---------------------|
-| Visitas landing page | 500+ | Romina (Clarity) |
-| Formularios enviados | 20+ | Romina (Chatwoot) |
-| Leads calificados | 10+ | Arturo |
-| Demos agendadas | 5+ | Germán |
-| Propuestas enviadas | 3+ | Arturo |
-| Clientes cerrados | 1-2 | Germán |
-| Posts publicados (total mes) | 12+ | Valentina |
-| Seguidores nuevos (total) | 50+ | Valentina |
+| ⬜ Pendiente | 🔄 En progreso | ✅ Completado | ❌ Bloqueado |
+|-------------|---------------|--------------|-------------|
 
 ---
 
 ## 🔗 Enlaces del vault
 
-- [[MARKETING-CAMPAÑA-EFICIENCIA-JUN2026]] — Campaña "Tu negocio funciona solo" (3 posts)
-- [[EQUIPO-RENATA-MARKETING]] — Perfil de Renata (Marketing AI)
-- [[EQUIPO-ARTURO-VENTAS]] — Perfil de Arturo (Ventas AI)
-- [[CATALOGO-PRODUCTOS-KLIPO]] — Catálogo completo de productos
-- [[FOUNDERS-PABLO-HENRIQUEZ]] — Pablo · Founder
-- [[FOUNDERS-GERMAN-LABRANA]] — Germán · Founder
-- [[CLIENTES-CAMILO-PENDIENTE]] — Cliente Camilo (pendiente)
-- [[ROMINA-MI-ALMA]] — Romina · COO
+- [[MARKETING-CAMPAÑA-EFICIENCIA-JUN2026]] — Campaña "Tu negocio funciona solo"
+- [[EQUIPO-RENATA-MARKETING]] — Perfil de Renata
+- [[CATALOGO-PRODUCTOS-KLIPO]] — Catálogo de productos
+- [[CLIENTES-CAMILO-PENDIENTE]] — Camilo (pendiente)
+- [[FOUNDERS-PABLO-HENRIQUEZ]] — Pablo
+- [[FOUNDERS-GERMAN-LABRANA]] — Germán
+- [[ROMINA-MI-ALMA]] — Romina
 
 ---
 
