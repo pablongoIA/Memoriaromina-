@@ -70,6 +70,8 @@
 | [🔐 CATALOGO-CONSERJERIA.md](./CATALOGO-CONSERJERIA.md) | ConserjerIA — producto de conserjería virtual |
 | [🍳 CATALOGO-KDS-COCINA.md](./CATALOGO-KDS-COCINA.md) | KDS Cocina — display digital para cocinas |
 | [🧠 CATALOGO-CONSULTORIA-IA.md](./CATALOGO-CONSULTORIA-IA.md) | Consultoría IA — servicios de asesoría |
+| [📅 CATALOGO-KOLMENA-BOOKING.md](./CATALOGO-KOLMENA-BOOKING.md) | Kolmena Booking — agendamiento inteligente de citas |
+| [🚀 CATALOGO-KOLMENA-ONBOARDING.md](./CATALOGO-KOLMENA-ONBOARDING.md) | Kolmena Onboarding — bot IA para emprendedores (vaca lechera) |
 
 ---
 
@@ -95,11 +97,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| 📄 Archivos totales | **33** (incluyendo este índice) |
+| 📄 Archivos totales | **35** (incluyendo este índice) |
 | 🗂️ Categorías | **8** (Romina, Equipo, Clientes, Proyectos, Infraestructura, Catálogo, Marketing, Founders) |
 | 👥 Miembros del equipo | **6** fichas de perfil |
 | 🤝 Clientes activos | **3** |
-| 📦 Productos en catálogo | **6** |
+| 📦 Productos en catálogo | **7** |
 | 🎯 Proyectos en curso | **2** |
 
 ---

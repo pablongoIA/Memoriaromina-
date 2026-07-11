@@ -2,7 +2,7 @@
 
 > **Índice general de todos los productos y servicios que comercializa Klipo.**
 > *Mantenido por Romina · COO @ Klipo SpA*
-> *Última actualización: 20 Jun 2026*
+> *Última actualización: 11 Jul 2026*
 
 ---
 
@@ -15,6 +15,8 @@
 | 3 | **KDS Cocina** (`[[CATALOGO-KDS-COCINA]]`) | $200K CLP/mes | Restaurantes, cocinas, delivery, comedores industriales | 1-2 semanas | Sistema digital de display de pedidos en cocina (Kitchen Display System). Integración con POS y plataformas de delivery. |
 | 4 | **InmobiliariaBot** (`[[CATALOGO-INMOBILIARIABOT]]`) | $250K CLP/mes | Inmobiliarias, corredores de propiedades, administradores de edificios | 2-3 semanas | Bot automatizado para gestión de propiedades, leads, visitas y seguimiento de clientes inmobiliarios. |
 | 5 | **ConcerjerIA** (`[[CATALOGO-CONSERJERIA]]`) | $250K CLP/mes | Condominios, edificios corporativos, hoteles, residenciales | 2-3 semanas | Conserjería virtual con IA — recepción, registro de visitas, notificaciones, gestión de pedidos y tickets. |
+| 6 | **Kolmena Booking** (`[[CATALOGO-KOLMENA-BOOKING]]`) | $250K CLP/mes | Salud, cosmetología, barberías, clínicas, fitness | 2-3 semanas | Agendamiento inteligente de citas 24/7 vía WhatsApp/web. Recordatorios automáticos, historial de clientes, múltiples profesionales. |
+| 7 | **Kolmena Onboarding** (`[[CATALOGO-KOLMENA-ONBOARDING]]`) | $250K CLP/mes | Emprendedores, micro-PYMEs, comercio informal | 2-3 semanas | Bot IA 24/7 + CRM simple + ERP básico para emprendedores. Detecta intención de compra. Componente IA de KLIPEA. |
 
 ---
 
@@ -29,6 +31,8 @@
 | 🏢 **Inmobiliarias** | InmobiliariaBot | — |
 | 🏠 **Condominios/Edificios** | ConcerjerIA | — |
 | 📋 **Pymes generales** | Consultoría IA → Kolmena Ventas | [[CLIENTES-CAMILO-PENDIENTE\|Camilo (pendiente)]] |
+| 💇 **Salud / Cosmetología** | Kolmena Booking | — |
+| 🧵 **Emprendedores** | Kolmena Onboarding | [[PROYECTO-KLIPEA]] |
 
 ---
 
@@ -45,7 +49,7 @@
 
 ## 💰 Modelo de precios
 
-- **Suscripción mensual recurrente**: Kolmena Ventas, KDS Cocina, InmobiliariaBot, ConcerjerIA
+- **Suscripción mensual recurrente**: Kolmena Ventas, KDS Cocina, InmobiliariaBot, ConcerjerIA, Kolmena Booking, Kolmena Onboarding
 - **One-shot**: Consultoría IA ($60K CLP)
 - **Facturación**: 50% inicial + 50% contra entrega
 
@@ -76,6 +80,8 @@ Diagnóstico gratis → Demo → Reunión → Cotización post-reunión
 | Kolmena Ventas | [[CLIENTES-SUSHI-KDS\|Sushi]] | ✅ Activo | `[[CLIENTES-SUSHI-KDS]]` |
 | Kolmena Ventas | [[CLIENTES-CAMILO-PENDIENTE\|Camilo]] | ⏳ Pendiente | `[[CLIENTES-CAMILO-PENDIENTE]]` |
 | KDS Cocina | [[CLIENTES-SUSHI-KDS\|Sushi]] | ✅ Activo | `[[CLIENTES-SUSHI-KDS]]` |
+| Kolmena Booking | — | 🔄 En empaquetado | `[[CATALOGO-KOLMENA-BOOKING]]` |
+| Kolmena Onboarding | [[PROYECTO-KLIPEA]] | 🔄 MVP en definición | `[[CATALOGO-KOLMENA-ONBOARDING]]` |
 
 ---
 
@@ -86,6 +92,8 @@ Diagnóstico gratis → Demo → Reunión → Cotización post-reunión
 - [[CATALOGO-KDS-COCINA]] — Detalle de KDS Cocina
 - [[CATALOGO-INMOBILIARIABOT]] — Detalle de InmobiliariaBot
 - [[CATALOGO-CONSERJERIA]] — Detalle de ConcerjerIA
+- [[CATALOGO-KOLMENA-BOOKING]] — Detalle de Kolmena Booking
+- [[CATALOGO-KOLMENA-ONBOARDING]] — Detalle de Kolmena Onboarding
 - [[CLIENTES-BARBERIA]] — Cliente: Barbería
 - [[CLIENTES-SUSHI-KDS]] — Cliente: Sushi + KDS
 - [[CLIENTES-CAMILO-PENDIENTE]] — Cliente: Camilo (pendiente)

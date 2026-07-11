@@ -38,6 +38,8 @@
 | `CATALOGO-CONSERJERIA.md` | ConcerjerIA |
 | `CATALOGO-KDS-COCINA.md` | KDS Cocina |
 | `CATALOGO-CONSULTORIA-IA.md` | Consultoría IA |
+| `CATALOGO-KOLMENA-BOOKING.md` | Kolmena Booking — Agendamiento inteligente de citas |
+| `CATALOGO-KOLMENA-ONBOARDING.md` | Kolmena Onboarding — Bot IA para emprendedores (MVP / Vaca lechera) |
 | `MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md` | Campaña "Tu negocio funciona solo" |
 | `MARKETING-PLANNER-30DIAS.md` | Planner 30 días — tareas de marketing, founders y ventas |
 | `FOUNDERS-PABLO-HENRIQUEZ.md` | Pablo, Founder |
