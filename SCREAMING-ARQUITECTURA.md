@@ -28,20 +28,20 @@
 | `INFRA-CHATWOOT.md` | Chatwoot ConserjerIA |
 | `INFRA-MICROSOFT-ECOSYSTEM.md` | Outlook, OneDrive, Graph |
 | `INFRA-NOCODB.md` | NocoDB |
-| `INFRA-YCLOUD-WHATSAPP.md` | WhatsApp Cloud API + YCloud — configuración, restricciones y alternativas móvil |
+| `INFRA-YCLOUD-WHATSAPP.md` | WhatsApp Cloud API + YCloud |
 | `INFRA-VPS-EASYPANEL.md` | Infraestructura VPS |
 | `INFRA-HERMES-AGENT.md` | Framework Hermes Agent |
 | `INFRA-HUMANIZACION-CHATBOTS.md` | Norma general de humanización para todos los chatbots |
-| `CATALOGO-PRODUCTOS-KLIPO.md` | Todos los productos de Klipo |
-| `CATALOGO-KOLMENA-VENTAS.md` | Kolmena Ventas |
-| `CATALOGO-INMOBILIARIABOT.md` | InmobiliariaBot |
-| `CATALOGO-CONSERJERIA.md` | ConcerjerIA |
-| `CATALOGO-KDS-COCINA.md` | KDS Cocina |
-| `CATALOGO-CONSULTORIA-IA.md` | Consultoría IA |
+| `CATALOGO-PRODUCTOS-KLIPO.md` | Todos los productos de Klipo (4: 3 kolmenas + consultoría) |
+| `CATALOGO-CONSERJERIA.md` | Kolmena ConcerjerIA |
 | `CATALOGO-KOLMENA-BOOKING.md` | Kolmena Booking — Agendamiento inteligente de citas |
-| `CATALOGO-KOLMENA-ONBOARDING.md` | Kolmena Onboarding — Bot IA para emprendedores (MVP / Vaca lechera) |
+| `CATALOGO-KOLMENA-ONBOARDING.md` | Kolmena Onboarding — Bot IA para emprendedores (MVP) |
+| `CATALOGO-CONSULTORIA-IA.md` | Consultoría IA |
+| `CATALOGO-KDS-COCINA.md` | ⚠️ Producto personal de Pablo — fuera del catálogo Klipo |
+| `CATALOGO-INMOBILIARIABOT.md` | ⚠️ Producto personal de Pablo — fuera del catálogo Klipo |
+| `CATALOGO-KOLMENA-VENTAS.md` | ⚠️ Obsoleto — reemplazado por Booking + Onboarding + ConcerjerIA |
 | `MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md` | Campaña "Tu negocio funciona solo" |
-| `MARKETING-PLANNER-30DIAS.md` | Planner 30 días — tareas de marketing, founders y ventas |
+| `MARKETING-PLANNER-30DIAS.md` | Planner 30 días |
 | `FOUNDERS-PABLO-HENRIQUEZ.md` | Pablo, Founder |
 | `FOUNDERS-GERMAN-LABRANA.md` | Germán, Founder |
 
@@ -69,7 +69,7 @@ Las notas se linkean entre sí con sintaxis `[[Nota]]`. Por ejemplo:
 cd /root/memoriarominaklipo && git add -A && git commit -m "Romina: sync $(date +%F_%T)" --quiet && git push origin main
 ```
 
-**¿Por qué?** Pablo tiene este repo clonado en su PC (`C:\Users\valen\OneDrive\Escritorio\Klipo\memoria romina\memoriarominaklipo`) con el plugin **Obsidian Git**, que hace pull automático cada 5 min y al abrir Obsidian. Para forzar manual: `Ctrl+P → Obsidian Git: Pull`.
+**¿Por qué?** Pablo tiene este repo clonado en su PC con el plugin **Obsidian Git**, que hace pull automático cada 5 min.
 
 **Repo:** `github.com/pablongoIA/Memoriaromina-`
 

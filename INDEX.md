@@ -64,14 +64,11 @@
 
 | Archivo | Descripción |
 |---------|-------------|
-| [🏷️ CATALOGO-PRODUCTOS-KLIPO.md](./CATALOGO-PRODUCTOS-KLIPO.md) | Todos los productos y servicios de Klipo |
-| [📊 CATALOGO-KOLMENA-VENTAS.md](./CATALOGO-KOLMENA-VENTAS.md) | Kolmena Ventas — CRM y pipeline comercial |
-| [🏡 CATALOGO-INMOBILIARIABOT.md](./CATALOGO-INMOBILIARIABOT.md) | InmobiliariaBot — producto chatbot para inmobiliarias |
-| [🔐 CATALOGO-CONSERJERIA.md](./CATALOGO-CONSERJERIA.md) | ConserjerIA — producto de conserjería virtual |
-| [🍳 CATALOGO-KDS-COCINA.md](./CATALOGO-KDS-COCINA.md) | KDS Cocina — display digital para cocinas |
-| [🧠 CATALOGO-CONSULTORIA-IA.md](./CATALOGO-CONSULTORIA-IA.md) | Consultoría IA — servicios de asesoría |
+| [🏷️ CATALOGO-PRODUCTOS-KLIPO.md](./CATALOGO-PRODUCTOS-KLIPO.md) | Todos los productos y servicios de Klipo (4 productos) |
+| [🔐 CATALOGO-CONSERJERIA.md](./CATALOGO-CONSERJERIA.md) | Kolmena ConcerjerIA — conserjería virtual con IA |
 | [📅 CATALOGO-KOLMENA-BOOKING.md](./CATALOGO-KOLMENA-BOOKING.md) | Kolmena Booking — agendamiento inteligente de citas |
-| [🚀 CATALOGO-KOLMENA-ONBOARDING.md](./CATALOGO-KOLMENA-ONBOARDING.md) | Kolmena Onboarding — bot IA para emprendedores (vaca lechera) |
+| [🚀 CATALOGO-KOLMENA-ONBOARDING.md](./CATALOGO-KOLMENA-ONBOARDING.md) | Kolmena Onboarding — bot IA para emprendedores |
+| [🧠 CATALOGO-CONSULTORIA-IA.md](./CATALOGO-CONSULTORIA-IA.md) | Consultoría IA — capacitación y diagnóstico |
 
 ---
 
@@ -79,8 +76,8 @@
 
 | Archivo | Descripción |
 |---------|-------------|
-| [📋 MARKETING-PLANNER-30DIAS.md](./MARKETING-PLANNER-30DIAS.md) | Planner 30 días — tareas de marketing, ventas y founders con asignación por persona |
-| [📢 MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md](./MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md) | Campaña "Tu negocio funciona solo" — 3 posts completos (copy + brief visual) |
+| [📋 MARKETING-PLANNER-30DIAS.md](./MARKETING-PLANNER-30DIAS.md) | Planner 30 días — tareas de marketing, ventas y founders |
+| [📢 MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md](./MARKETING-CAMPAÑA-EFICIENCIA-JUN2026.md) | Campaña "Tu negocio funciona solo" |
 
 ---
 
@@ -101,7 +98,7 @@
 | 🗂️ Categorías | **8** (Romina, Equipo, Clientes, Proyectos, Infraestructura, Catálogo, Marketing, Founders) |
 | 👥 Miembros del equipo | **6** fichas de perfil |
 | 🤝 Clientes activos | **3** |
-| 📦 Productos en catálogo | **7** |
+| 📦 Productos en catálogo | **4** (3 kolmenas + consultoría) |
 | 🎯 Proyectos en curso | **2** |
 
 ---
@@ -117,10 +114,10 @@
 
 ## 🏗️ Screaming Architecture
 
-Este vault sigue el principio de **Screaming Architecture**: el nombre de cada archivo *grita* lo que contiene. No hay ambigüedad. Cada archivo pertenece a una categoría clara y su prefijo indica el dominio.
+Este vault sigue el principio de **Screaming Architecture**: el nombre de cada archivo *grita* lo que contiene. No hay ambigüedad.
 
 ➡️ [Leer Screaming Architecture →](./SCREAMING-ARQUITECTURA.md)
 
 ---
 
-*Creado y mantenido por Romina — Junio 2026 | Screaming Architecture*
+*Creado y mantenido por Romina — Julio 2026 | Screaming Architecture*

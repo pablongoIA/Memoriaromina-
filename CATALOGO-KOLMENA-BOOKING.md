@@ -1,9 +1,9 @@
 # 📅 Kolmena Booking — Agendamiento Inteligente de Citas
 
-> **💰 Pricing:** $250.000 CLP/mes  
-> **📦 Categoría:** [[CATALOGO-PRODUCTOS-KLIPO]] → Automatización & Agendamiento  
-> **📱 Canales:** WhatsApp · Web · Chatbot  
-> **🎯 Vertical principal:** Salud y Cosmetología  
+> **💰 Pricing:** $299.000 CLP instalación + mensualidad variable según dimensión del negocio
+> **📦 Categoría:** [[CATALOGO-PRODUCTOS-KLIPO]] → Kolmenas (Agentes IA)
+> **📱 Canales:** WhatsApp · Web · Chatbot
+> **🎯 Vertical principal:** Salud y Cosmetología
 
 ---
 
@@ -14,10 +14,11 @@
 | **Nombre** | Kolmena Booking |
 | **Alias** | Kolmena de Agendas |
 | **Tipo** | Agente IA (Kolmena) — suscripción mensual recurrente |
-| **Precio** | **$250.000 CLP/mes** |
+| **Instalación** | **$299.000 CLP** (one-shot) |
+| **Mensualidad** | **Variable** según dimensión del negocio |
 | **Implementación** | 2-3 semanas |
 | **Modelo de pago** | 50% inicial + 50% contra entrega |
-| **Estado** | 🔄 En empaquetado — producto definido, falta ficha comercial |
+| **Estado** | 🔄 En empaquetado |
 
 ---
 
@@ -52,27 +53,11 @@ Agente IA especializado en **agendamiento inteligente de citas** para negocios q
 
 ---
 
-## 🏗️ Arquitectura Técnica
-
-```
-Cliente (WhatsApp/Web) → Kolmena Booking
-                              ↓
-                     Verifica disponibilidad
-                              ↓
-                     Confirma cita → Registra en BD
-                              ↓
-                     Envía recordatorios automáticos
-                     (24h antes → 1h antes)
-```
-
----
-
 ## 🔗 Enlaces del vault
 
 - [[CATALOGO-PRODUCTOS-KLIPO]] — Índice general de todos los productos Klipo
-- [[CATALOGO-KOLMENA-VENTAS]] — Kolmena Ventas (producto estrella)
-- [[CATALOGO-KOLMENA-ONBOARDING]] — Kolmena Onboarding (MVP / Vaca lechera)
-- [[CATALOGO-CONSERJERIA]] — ConcerjerIA
+- [[CATALOGO-CONSERJERIA]] — Kolmena ConcerjerIA
+- [[CATALOGO-KOLMENA-ONBOARDING]] — Kolmena Onboarding
 - [[CLIENTES-BARBERIA]] — Cliente: Barbería (agendamiento en operación)
 
 ---

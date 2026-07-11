@@ -1,15 +1,15 @@
 # 🧠 Consultoría IA — Capacitación y Transformación Digital con Inteligencia Artificial
 
-> **💰 Pricing:** $60.000 CLP (one-shot por sesión)  
-> **📦 Categoría:** [[CATALOGO-PRODUCTOS-KLIPO]] → Servicios Profesionales  
-> **🎯 Formato:** Sesión one-shot · Presencial o Remoto  
+> **💰 Pricing:** $299.000 CLP instalación + mensualidad variable según dimensión del negocio
+> **📦 Categoría:** [[CATALOGO-PRODUCTOS-KLIPO]] → Servicios Profesionales
+> **🎯 Formato:** Sesión intensiva · Presencial o Remoto
 > **👥 Dirigido a:** Empresas, equipos y profesionales
 
 ---
 
 ## 📋 Descripción
 
-Servicio de **consultoría y capacitación one-shot** en Inteligencia Artificial para empresas. Una sesión intensiva donde el equipo Klipo capacita al equipo cliente en fundamentos de IA, herramientas prácticas, casos de uso específicos para su industria y un plan de **transformación digital** accionable. Incluye diagnóstico estratégico y recomendaciones personalizadas.
+Servicio de **consultoría y capacitación** en Inteligencia Artificial para empresas. Una sesión intensiva donde el equipo Klipo capacita al equipo cliente en fundamentos de IA, herramientas prácticas, casos de uso específicos para su industria y un plan de **transformación digital** accionable. Incluye diagnóstico estratégico y recomendaciones personalizadas.
 
 ---
 
@@ -36,13 +36,12 @@ Servicio de **consultoría y capacitación one-shot** en Inteligencia Artificial
 
 ---
 
-## 💡 ¿Por Qué una Sesión One-Shot?
+## 💡 ¿Por Qué una Sesión Intensiva?
 
 | Beneficio | Descripción |
 |---|---|
-| **Bajo compromiso** | Una sola sesión, sin contratos largos |
-| **Resultados inmediatos** | Sales con un plan accionable el mismo día |
-| **Costo accesible** | $60.000 CLP — inversión mínima |
+| **Bajo compromiso** | Una sesión, sin contratos largos |
+| **Resultados inmediatos** | Plan accionable el mismo día |
 | **Sin bla bla teórico** | 100% práctico, aplicable desde el día 1 |
 | **Personalizado** | Contenido adaptado a la industria y tamaño del cliente |
 
@@ -53,26 +52,20 @@ Servicio de **consultoría y capacitación one-shot** en Inteligencia Artificial
 - **Procesos identificados para automatizar:** 5–10 por sesión
 - **Ahorro estimado post-implementación:** 20–40% en tareas repetitivas
 - **Madurez digital del equipo:** Salto de nivel 1 a nivel 3 (escala 1–5)
-- **ROI de la sesión:** 50x–100x (el costo se recupera con el primer proceso automatizado)
-
----
-
-## 🧩 Proyectos y Clientes Relacionados
-
-- [[CLIENTE-EMPRESA-FINANCIERA-CL]] — Capacitación a equipo de 25 personas en IA financiera
-- [[PROYECTO-TRANSFORMACION-DIGITAL-CL]] — Programa de transformación digital para PYMEs
-- [[CLIENTE-AGENCIA-MARKETING]] — Automatización de contenido con IA generativa
-- [[PROYECTO-CAPACITACION-RRHH]] — Workshop de IA aplicada a selección de personal
 
 ---
 
 ## 🔗 Enlaces
 
 - [[CATALOGO-PRODUCTOS-KLIPO]] — Catálogo completo de productos Klipo
-- [[CATALOGO-INMOBILIARIABOT]] — Chatbot inmobiliario para clasificación de leads
-- [[CATALOGO-CONSERJERIA]] — Sistema de tickets inteligente
-- [[CATALOGO-KDS-COCINA]] — Pantalla digital de cocina
+- [[CATALOGO-CONSERJERIA]] — Kolmena ConcerjerIA
+- [[CATALOGO-KOLMENA-BOOKING]] — Kolmena Booking
+- [[CATALOGO-KOLMENA-ONBOARDING]] — Kolmena Onboarding
 
 ---
 
-> 📌 *Este servicio complementa los productos automatizados de Klipo. Ideal como puerta de entrada para clientes que luego adoptan soluciones como [[CATALOGO-INMOBILIARIABOT]] o [[CATALOGO-CONSERJERIA]].*
+> 📌 *Este servicio complementa las kolmenas de Klipo. Ideal como puerta de entrada para clientes que luego adoptan soluciones como [[CATALOGO-CONSERJERIA]], [[CATALOGO-KOLMENA-BOOKING]] o [[CATALOGO-KOLMENA-ONBOARDING]].*
+
+---
+
+*Parte del vault de [[ROMINA-MI-ALMA|Romina]] · Klipo SpA*
