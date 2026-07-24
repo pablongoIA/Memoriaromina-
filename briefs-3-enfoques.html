@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klipo — 3 Briefs × 4 Productos</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 2rem; }
+        header {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        h1 { font-size: 2rem; font-weight: 700; background: linear-gradient(90deg, #58a6ff, #a371f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .subtitle { color: #8b949e; margin-top: 0.5rem; font-size: 1.1rem; }
+
+        /* Tabs */
+        .tabs { display: flex; gap: 0.5rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .tab-btn {
+            padding: 0.75rem 1.5rem;
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            color: #8b949e;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: 500;
+        }
+        .tab-btn:hover { border-color: #58a6ff; color: #e6edf3; }
+        .tab-btn.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+
+        /* Product Grid */
+        .brief-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+        .brief-card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .brief-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.4); }
+        .brief-card h2 { font-size: 1.25rem; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.5rem; }
+        .badge {
+            font-size: 0.7rem; padding: 0.2rem 0.5rem; border-radius: 4px;
+            font-weight: 600; text-transform: uppercase;
+        }
+        .badge-kolmena { background: #1f6feb20; color: #58a6ff; border: 1px solid #1f6feb40; }
+        .badge-consultoria { background: #a371f720; color: #a371f7; border: 1px solid #a371f740; }
+        .pricing { color: #7ee787; font-weight: 600; font-size: 0.9rem; margin-bottom: 1rem; }
+        .section { margin-bottom: 1rem; }
+        .section-title { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em; color: #8b949e; margin-bottom: 0.5rem; display: flex; align-items: center; gap: 0.4rem; }
+        .bullet { font-size: 0.9rem; margin: 0.35rem 0; padding-left: 1rem; position: relative; color: #c9d1d9; }
+        .bullet::before { content: "→"; position: absolute; left: 0; color: #58a6ff; }
+        .vertical-tag { display: inline-block; font-size: 0.65rem; padding: 0.15rem 0.4rem; background: #30363d; color: #8b949e; border-radius: 3px; margin: 0.15rem; }
+        .cta { margin-top: 1rem; padding: 0.75rem; background: #1f6feb15; border: 1px solid #1f6feb40; border-radius: 8px; font-size: 0.85rem; text-align: center; color: #58a6ff; }
+
+        .brief-panel { display: none; }
+        .brief-panel.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        /* Models info */
+        .models-info {
+            margin-top: 3rem; padding: 1.5rem; background: #161b22; border: 1px solid #30363d; border-radius: 12px;
+        }
+        .models-info h3 { margin-bottom: 1rem; color: #58a6ff; }
+        .model-item { display: flex; justify-content: space-between; padding: 0.5; margin: 0.5rem 0; padding: 0.75rem; background: #0d1117; border-radius: 8px; border: 1px solid #30363d; }
+        .model-name { font-weight: 600; }
+        .model-badge { font-size: 0.75rem; padding: 0.2rem 0.5rem; border-radius: 4px; background: #23863620; color: #7ee787; }
+
+        @media (max-width: 768px) {
+            .container { padding: 1rem; }
+            .brief-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Klipo SpA — 3 Briefs × 4 Productos</h1>
+            <p class="subtitle">Tres perspectivas estratégicas para el mismo portafolio. Precio unificado: $299K CLP instalación + mensualidad variable.</p>
+        </header>
+
+        <nav class="tabs" role="tablist">
+            <button class="tab-btn active" role="tab" data-tab="comercial" aria-selected="true">💼 Brief Comercial / Ventas</button>
+            <button class="tab-btn" role="tab" data-tab="tecnico" aria-selected="false">⚙️ Brief Técnico / Arquitectura</button>
+            <button class="tab-btn" role="tab" data-tab="estrategico" aria-selected="false">🎯 Brief Estratégico / Go-to-Market</button>
+        </nav>
+
+        <!-- ========== BRIEF 1: COMERCIAL ========== -->
+        <section class="brief-panel active" id="comercial" role="tabpanel" aria-label="Brief Comercial">
+            <div class="brief-grid">
+
+                <!-- ConcerjerIA -->
+                <article class="brief-card">
+                    <h2>🏢 Kolmena ConcerjerIA <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">$299K instalación + mensualidad variable</div>
+                    <div class="section"><div class="section-title">🎯 Dolor que resolvemos</div>
+                        <div class="bullet">Condominios pagan guardias 24/7 que duermen o no atienden</div>
+                        <div class="bullet">Edificios corporativos pierden trazabilidad de visitas y proveedores</div>
+                        <div class="bullet">Hoteles: recepción colapsa en check-in/out, pedidos a room service se pierden</div>
+                    </div>
+                    <div class="section"><div class="section-title">💰 ROI para el cliente</div>
+                        <div class="bullet">Ahorro 60-80% vs. personal de conserjería nocturno</div>
+                        <div class="bullet">Cero no-shows de proveedores (SLA trackeado)</div>
+                        <div class="bullet">Valor percibido por residentes/inquilinos → retención y alquiler premium</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Verticales + Objection Handling</div>
+                        <span class="vertical-tag">Condominios</span><span class="vertical-tag">Ed. Corporativos</span><span class="vertical-tag">Hoteles</span>
+                        <div class="bullet">"Ya tenemos conserje" → "¿Cubre 24/7 sin turnos extra? ¿Tiene trazabilidad total?"</div>
+                        <div class="bullet">"Es caro" → "Cuesta 1/3 de un guardia. Se paga solo en 2 meses."</div>
+                    </div>
+                    <div class="cta">Demo en 15 min → Cierre en 2 reuniones</div>
+                </article>
+
+                <!-- Booking -->
+                <article class="brief-card">
+                    <h2>📅 Kolmena Booking <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">$299K instalación + mensualidad variable</div>
+                    <div class="section"><div class="section-title">🎯 Dolor que resolvemos</div>
+                        <div class="bullet">No-shows matan rentabilidad: 15-30% citas perdidas sin aviso</div>
+                        <div class="bullet">Recepcionista humano = horario limitado + errores + costo fijo alto</div>
+                        <div class="bullet">Clientes quieren reservar a las 23:00 desde WhatsApp, no llamar en horario oficina</div>
+                    </div>
+                    <div class="section"><div class="section-title">💰 ROI para el cliente</div>
+                        <div class="bullet">Recupera 20-30% ingresos perdidos por no-shows (recordatorios auto)</div>
+                        <div class="bullet">Elimina 1 FTE recepción = $400-600K/mes ahorro directo</div>
+                        <div class="bullet">Upselling automático: "¿Quiere agregar manicure a su corte?"</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Verticales + Objection Handling</div>
+                        <span class="vertical-tag">Salud</span><span class="vertical-tag">Cosmetología</span><span class="vertical-tag">Barberías</span><span class="vertical-tag">Fitness</span>
+                        <div class="bullet">"Mis clientes son mayores, no usan WhatsApp" → "El 78% de +60 usa WhatsApp diario en LatAm"</div>
+                        <div class="bullet">"Tengo agenda en papel/Google Calendar" → "Migración en 1 click, cero fricción"</div>
+                    </div>
+                    <div class="cta">Demo live con su calendario real → Piloto 2 semanas → Cierre</div>
+                </article>
+
+                <!-- Onboarding -->
+                <article class="brief-card">
+                    <h2>🚀 Kolmena Onboarding <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">$299K instalación + mensualidad variable</div>
+                    <div class="section"><div class="section-title">🎯 Dolor que resolvemos</div>
+                        <div class="bullet">Emprendedor informal: atiende WhatsApp 18h/día, no escala, no sabe si gana</div>
+                        <div class="bullet">Pierde ventas por no responder rápido ("willingness to pay" expira en minutos)</div>
+                        <div class="bullet">No tiene CRM, ni control de stock, ni sabe costos reales</div>
+                    </div>
+                    <div class="section"><div class="section-title">💰 ROI para el cliente</div>
+                        <div class="bullet">Convierte 3-5x más leads gracias a respuesta instantánea 24/7</div>
+                        <div class="bullet">ERP básico le dice por primera vez "estás ganando $X" o "perdiendo $Y"</div>
+                        <div class="bullet">Costo = 1 pedido mediano/mes. Se paga solo con 1 venta extra</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Verticales + Objection Handling</div>
+                        <span class="vertical-tag">Textil</span><span class="vertical-tag">Artesanía</span><span class="vertical-tag">Comida</span><span class="vertical-tag">E-commerce incipiente</span>
+                        <div class="bullet">"No sé tecnología" → "Todo por WhatsApp. Cero aprendizaje. Usted solo vende."</div>
+                        <div class="bullet">"Muy caro para mi tamaño" → "¿Cuánto pierde por no contestar a las 22:00?"</div>
+                    </div>
+                    <div class="cta">MVP Klipea Bolivia → Beta testers Comité Cívico Femenino SCZ → Escalar Chile</div>
+                </article>
+
+                <!-- Consultoría IA -->
+                <article class="brief-card">
+                    <h2>🧠 Consultoría IA <span class="badge badge-consultoria">Servicio</span></h2>
+                    <div class="pricing">$299K instalación + mensualidad variable</div>
+                    <div class="section"><div class="section-title">🎯 Dolor que resolvemos</div>
+                        <div class="bullet">PYME sabe que "hay que hacer algo con IA" pero no sabe QUÉ ni CÓMO</div>
+                        <div class="bullet">Miedo a invertir en herramientas que no usan (ChatGPT Pro sin adopción)</div>
+                        <div class="bullet">Proveedores venden humo; necesitan roadmap accionable, no slides</div>
+                    </div>
+                    <div class="section"><div class="section-title">💰 ROI para el cliente</div>
+                        <div class="bullet">Identifica 5-10 procesos automatizables en 1 sesión → quick wins inmediatos</div>
+                        <div class="bullet">Roadmap priorizado: empieza por lo que da plata mañana, no en 6 meses</div>
+                        <div class="bullet">Puerta de entrada natural a Kolmenas (upsell orgánico, no forzado)</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Verticales + Objection Handling</div>
+                        <span class="vertical-tag">Pymes generales</span><span class="vertical-tag">Startups</span><span class="vertical-tag">Equipos Mkt/Ventas</span><span class="vertical-tag">Profesionales</span>
+                        <div class="bullet">"Ya usamos ChatGPT" → "Úsenlo para chatear. Nosotros lo integramos a sus procesos."</div>
+                        <div class="bullet">"Muy teórico" → "Entregable: lista de automatizaciones + responsable + timeline + costo."</div>
+                    </div>
+                    <div class="cta">Diagnóstico gratis 30 min → Sesión intensiva 4h → Roadmap escrito → Upsell a Kolmena</div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== BRIEF 2: TÉCNICO ========== -->
+        <section class="brief-panel" id="tecnico" role="tabpanel" aria-label="Brief Técnico">
+            <div class="brief-grid">
+
+                <article class="brief-card">
+                    <h2>🏢 Kolmena ConcerjerIA <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">Stack: n8n + LLM (OpenRouter) + Chatwoot + PostgreSQL</div>
+                    <div class="section"><div class="section-title">🏗️ Arquitectura</div>
+                        <div class="bullet">Ingress: WhatsApp Cloud API / Telegram Bot API / SMTP → Webhook n8n</div>
+                        <div class="bullet">Clasificador: LLM few-shot (3 categorías: admin, mantención, seguridad) → 93% accuracy</div>
+                        <div class="bullet">Queue: Redis + BullMQ por prioridad/SLA → Workers procesan tickets</div>
+                        <div class="bullet">Notificaciones: Chatwoot (agentes) + Webhooks (Slack/Email/WA) multi-canal</div>
+                        <div class="bullet">Persistencia: PostgreSQL (tickets, visitas, SLA logs) + NocoDB admin UI</div>
+                    </div>
+                    <div class="section"><div class="section-title">🔧 Implementación (2-3 sem)</div>
+                        <div class="bullet">Sem 1: Webhooks + clasificador + BD schema + Chatwoot inbox setup</div>
+                        <div class="bullet">Sem 2: SLA engine + escalación auto + notificaciones multi-canal</div>
+                        <div class="bullet">Sem 3: Dashboard temps real + reportes mensuales auto + UAT + Go-live</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Escalabilidad & Observabilidad</div>
+                        <div class="bullet">Horizontal: workers stateless → k8s HPA por queue depth</div>
+                        <div class="bullet">Tokens: ~2M/mes por edificio mediano (clasif + respuesta)</div>
+                        <div class="bullet">Logs: Loki + Grafana dashboards (latencia p95, accuracy, SLA breach rate)</div>
+                    </div>
+                    <div class="cta">Infra compartida Klipo — cliente zero-ops</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>📅 Kolmena Booking <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">Stack: n8n + Cal.com API / Google Calendar + LLM + Redis</div>
+                    <div class="section"><div class="section-title">🏗️ Arquitectura</div>
+                        <div class="bullet">Intent detection: LLM (booking/cancel/reschedule/faq) → router n8n</div>
+                        <div class="bullet">Disponibilidad: Cal.com headless / Google Calendar API (free-busy real-time)</div>
+                        <div class="bullet">Estado: Redis hash por tenant (slots, holds, confirmaciones) TTL 24h</div>
+                        <div class="bullet">Recordatorios: BullMQ jobs programados (T-24h, T-1h) → WhatsApp/Email</div>
+                        <div class="bullet">Multi-profesional: resource pooling + buffer times configurable por especialista</div>
+                    </div>
+                    <div class="section"><div class="section-title">🔧 Implementación (2-3 sem)</div>
+                        <div class="bullet">Sem 1: Calendar sync + intent router + WhatsApp template approval</div>
+                        <div class="bullet">Sem 2: Recordatorios + cancel/reagenda flow + panel admin NocoDB</div>
+                        <div class="bullet">Sem 3: Edge cases (overbooking, no-show tracking, waitlist) + Go-live</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Escalabilidad & Observabilidad</div>
+                        <div class="bullet">Stateless n8n workers → scale horizontal</div>
+                        <div class="bullet">Calendar API rate limits: cache free-busy 5min + batch requests</div>
+                        <div class="bullet">Métricas: conversion rate (lead→booked), no-show %, latency p95 < 2s</div>
+                    </div>
+                    <div class="cta">Infra Klipo — zero-ops para el cliente</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>🚀 Kolmena Onboarding <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">Stack: n8n + WhatsApp Cloud API + SQLite/PostgreSQL + LLM</div>
+                    <div class="section"><div class="section-title">🏗️ Arquitectura</div>
+                        <div class="bullet">NLU: LLM few-shot (intents: faq, product_inquiry, buy_signal, order, support)</div>
+                        <div class="bullet">Buy-signal detector: confidence scoring + keyword boosting → alerta push a emprendedor</div>
+                        <div class="bullet">CRM: SQLite embebido (tabla clients, states, interactions) → sync a PostgreSQL central</div>
+                        <div class="bullet">ERP básico: tablas purchases/sales + COGS simple → P&L mensual auto</div>
+                        <div class="bullet">Catálogo: NocoDB (emprendedor gestiona productos, fotos, precios sin código)</div>
+                    </div>
+                    <div class="section"><div class="section-title">🔧 Implementación (2-3 sem)</div>
+                        <div class="bullet">Sem 1: NLU + WhatsApp webhook + CRM schema + catálogo NocoDB</div>
+                        <div class="bullet">Sem 2: Buy-signal engine + ERP (compras/ventas) + P&L report generator</div>
+                        <div class="bullet">Sem 3: Landing generator (Crocoblock/JetEngine) + onboarding flow + Beta Klipea</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Escalabilidad & Observabilidad</div>
+                        <div class="bullet">Multi-tenant: 1 n8n instance, BD segregada por schema/tenant_id</div>
+                        <div class="bullet">Tokens: ~500K/mes por emprendedor (bajo volumen, alto valor)</div>
+                        <div class="bullet">KPIs: lead→sale conversion, tiempo respuesta, % emprendedores con P&L positivo</div>
+                    </div>
+                    <div class="cta">Motor IA de KLIPEA — shared infra, isolated data</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>🧠 Consultoría IA <span class="badge badge-consultoria">Servicio</span></h2>
+                    <div class="pricing">Entregable: Notion/GitBook + Diagrama Mermaid + Backlog Jira/Linear</div>
+                    <div class="section"><div class="section-title">🏗️ Metodología (Sesión 4h)</div>
+                        <div class="bullet">1. Discovery (45m): Mapeo procesos actuales + stack tools + pain points por área</div>
+                        <div class="bullet">2. IA Landscape (30m): Demo tools relevantes (no genérico — verticalizado)</div>
+                        <div class="bullet">3. Opportunity Mapping (60m): Matriz Impacto vs Esfuerzo → Top 5 quick wins</div>
+                        <div class="bullet">4. Architecture Sketch (45m): Diagrama n8n + LLM + Data flow por caso</div>
+                        <div class="bullet">5. Roadmap (60m): Backlog priorizado + owners + timeline + cost estimate</div>
+                    </div>
+                    <div class="section"><div class="section-title">🔧 Tooling Interno</div>
+                        <div class="bullet">Plantilla Notion estandarizada (sections fijas, campos obligatorios)</div>
+                        <div class="bullet">Mermaid diagrams para arquitectura (versionables en Git)</div>
+                        <div class="bullet">Calculadora ROI simple (horas ahorradas × costo hora × 12 meses)</div>
+                        <div class="bullet">Checklist compliance (Ley 21.719 datos, Ley 21.595 delitos económicos)</div>
+                    </div>
+                    <div class="section"><div class="section-title">📦 Entregables</div>
+                        <div class="bullet">Informe ejecutivo (2 páginas) + Roadmap técnico (Notion/GitBook)</div>
+                        <div class="bullet">Diagrama arquitectura objetivo (Mermaid → PNG + source)</div>
+                        <div class="bullet">Backlog priorizado en Linear/Jira con estimaciones</div>
+                        <div class="bullet">Cotización Kolmenas recomendadas (si aplica)</div>
+                    </div>
+                    <div class="cta">Output listo para ejecutar — no "ideas"</div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== BRIEF 3: ESTRATÉGICO ========== -->
+        <section class="brief-panel" id="estrategico" role="tabpanel" aria-label="Brief Estratégico">
+            <div class="brief-grid">
+
+                <article class="brief-card">
+                    <h2>🏢 Kolmena ConcerjerIA <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">TAM Chile: 12K+ condominios + 3K edificios corporativos</div>
+                    <div class="section"><div class="section-title">🏆 Posicionamiento</div>
+                        <div class="bullet">"La única conserjería IA con SLA contractual y trazabilidad legal"</div>
+                        <div class="bullet">Diferenciador: Clasificación por depto legal (admin/mantención/seguridad) + reportes listos para asamblea</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Go-to-Market</div>
+                        <div class="bullet">Canal: Administradoras de condominios (1 admin = 15-50 edificios)</div>
+                        <div class="bullet">Partner: Software de gestión inmobiliaria (Edifito, ComunidadFeliz, Kastor)</div>
+                        <div class="bullet">Piloto: 3 edificios administrador amigo Germán → Case study → Escalar</div>
+                    </div>
+                    <div class="section"><div class="section-title">🛡️ Defensibilidad</div>
+                        <div class="bullet">Data moat: Histórico de tickets + SLA reales entrenan clasificador propietario</div>
+                        <div class="bullet">Switching cost: Integración con Chatwoot + NocoDB + proveedores locales</div>
+                        <div class="bullet">Regulatorio: Reportes cumplen Ley 21.442 (copropiedad) → barrera entrada</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Roadmap 12m</div>
+                        <div class="bullet">Q3: Piloto 5 edificios + case study + integración Edifito API</div>
+                        <div class="bullet">Q4: Lanzamiento Chile + canal administradoras (revenue share 20%)</div>
+                        <div class="bullet">Q1'27: Bolivia (modelo replicable) + módulo "Reservas áreas comunes"</div>
+                    </div>
+                    <div class="cta">Objetivo: 50 edificios EOY 2026 → $15M MRR</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>📅 Kolmena Booking <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">TAM LatAm: 200K+ negocios citas (salud+belleza+fitness)</div>
+                    <div class="section"><div class="section-title">🏆 Posicionamiento</div>
+                        <div class="bullet">"Cal.com/Calendly nativo de WhatsApp para LatAm + recordatorios que sí funcionan"</div>
+                        <div class="bullet">Diferenciador: Multi-profesional nativo + waitlist auto + upsell IA en el flow</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Go-to-Market</div>
+                        <div class="bullet">Vertical entry: Barberías (ya tenemos caso Barbería) → Dental → Kinesio → Estética</div>
+                        <div class="bullet">Canal: Asociaciones gremiales (Colegio Dentistas, Barber Association Chile)</div>
+                        <div class="bullet">PLG: Free tier 50 citas/mes → Upgrade por volumen + multi-profesional</div>
+                    </div>
+                    <div class="section"><div class="section-title">🛡️ Defensibilidad</div>
+                        <div class="bullet">WhatsApp Business API templates approved (barrera 2-3 sem competencia)</div>
+                        <div class="bullet">Integración nativa Cal.com/Google Calendar + buffer logic propietaria</div>
+                        <div class="bullet">Data: No-show patterns por vertical → modelo predictivo overbooking inteligente</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Roadmap 12m</div>
+                        <div class="bullet">Q3: Free tier + waitlist + upsell IA (cross-sell servicios)</div>
+                        <div class="bullet">Q4: Marketplace add-ons (pagos, recordatorios voz, fidelización)</div>
+                        <div class="bullet">Q1'27: Brasil (WhatsApp dominante) + white-label para SaaS verticales</div>
+                    </div>
+                    <div class="cta">Objetivo: 200 negocios EOY 2026 → $30M MRR</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>🚀 Kolmena Onboarding <span class="badge badge-kolmena">Kolmena</span></h2>
+                    <div class="pricing">TAM Bolivia+Chile: 2M+ emprendedores informales digitalizables</div>
+                    <div class="section"><div class="section-title">🏆 Posicionamiento</div>
+                        <div class="bullet">"El primer ERP+CRM+Bot que entiende al emprendedor informal — todo por WhatsApp"</div>
+                        <div class="bullet">Diferenciador: Detección intención de compra + P&L automático + zero learning curve</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Go-to-Market</div>
+                        <div class="bullet">KLIPEA = Plataforma (web) + Kolmena Onboarding (IA) — Bundle inseparable</div>
+                        <div class="bullet">Beta: Comité Cívico Femenino Santa Cruz (200 emprendedoras) → Case study Bolivia</div>
+                        <div class="bullet">Canal: Municipalidades, ONGs emprendimiento, Cámaras de comercio, Bancos (RSE)</div>
+                    </div>
+                    <div class="section"><div class="section-title">🛡️ Defensibilidad</div>
+                        <div class="bullet">UX WhatsApp-native: competencia requiere app/web → fricción alta</div>
+                        <div class="bullet">ERP simplificado: Competidores (Tiendanube, Jumpseller) no tienen P&L auto</div>
+                        <div class="bullet">Ecosistema KLIPEA: Landing generator + pagos + logística + IA = moat amplio</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Roadmap 12m</div>
+                        <div class="bullet">Q3: Beta Bolivia (200) + MVP Chile (50) + Landing generator</div>
+                        <div class="bullet">Q4: Pagos integrados (MercadoPago/Khipu) + Facturación electrónica (SII)</div>
+                        <div class="bullet">Q1'27: Paraguay + Marketplace proveedores + Micro-crédito scoring (data ERP)</div>
+                    </div>
+                    <div class="cta">Objetivo: 5K emprendedores EOY 2026 → $50M MRR (volumen × ticket bajo)</div>
+                </article>
+
+                <article class="brief-card">
+                    <h2>🧠 Consultoría IA <span class="badge badge-consultoria">Servicio</span></h2>
+                    <div class="pricing">TAM Chile: 200K+ PYMEs sin estrategia IA definida</div>
+                    <div class="section"><div class="section-title">🏆 Posicionamiento</div>
+                        <div class="bullet">"De 'IA es chat' a 'IA es proceso' en 4 horas — roadmap ejecutable, no PowerPoint"</div>
+                        <div class="bullet">Diferenciador: Entregable técnico (arquitectura + backlog) + compliance legal incluido</div>
+                    </div>
+                    <div class="section"><div class="section-title">🎯 Go-to-Market</div>
+                        <div class="bullet">Lead magnet: Quiz "¿Cuánto puede automatizar tu empresa?" (web + LinkedIn)</div>
+                        <div class="bullet">Canal: Contadores/Abogados (referidos: "tu cliente necesita esto")</div>
+                        <div class="bullet">Funnel: Quiz → Diagnóstico gratis 30m → Sesión pagada → Upsell Kolmena (attach rate 40%+)</div>
+                    </div>
+                    <div class="section"><div class="section-title">🛡️ Defensibilidad</div>
+                        <div class="bullet">Metodología propietaria (Impacto vs Esfuerzo + Compliance checklist)</div>
+                        <div class="bullet">Plantillas verticalizadas (20+ industrias) → velocidad entrega 4h vs 2 semanas consultoras grandes</div>
+                        <div class="bullet">Gateway a producto: Consultoría = CAC 0 para Kolmenas (lead ya calificado)</div>
+                    </div>
+                    <div class="section"><div class="section-title">📈 Roadmap 12m</div>
+                        <div class="bullet">Q3: Quiz interactivo web + 5 plantillas verticales + certificación "IA Ready Klipo"</div>
+                        <div class="bullet">Q4: Programa partners (contadores/abogados) + Revenue share 15%</div>
+                        <div class="bullet">Q1'27: Curso asíncrono (Klipo Academy) + Certificación empresarial</div>
+                    </div>
+                    <div class="cta">Objetivo: 100 sesiones EOY 2026 → $30M MRR + 40 Kolmenas vendidas via attach</div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ========== MODELOS CRONJOBS ========== -->
+        <section class="models-info">
+            <h3>🤖 Configuración de Modelos para Cronjobs (Nemotron 3 Ultra)</h3>
+            <div class="model-item">
+                <span class="model-name">Modelo actual (esta sesión)</span>
+                <span class="model-badge">nvidia/nemotron-3-ultra-550b-a55b:free @ OpenRouter</span>
+            </div>
+            <div class="model-item">
+                <span class="model-name">Para cronjobs — usar en <code>hermes config</code></span>
+                <span class="model-badge">Configurado por defecto al crear el job</span>
+            </div>
+            <div style="margin-top:1rem; padding:1rem; background:#0d1117; border-radius:8px; border:1px solid #30363d; font-size:0.85rem;">
+                <strong>Para fijar Nemotron 3 Ultra en todos los cronjobs:</strong><br>
+                <code>hermes config set model.default nvidia/nemotron-3-ultra-550b-a55b:free</code><br>
+                <code>hermes config set model.provider openrouter</code><br><br>
+                Al crear cronjobs con la tool <code>cronjob</code>, el modelo se "pinea" automáticamente al proveedor/modelo actual de la sesión. Como estás corriendo Nemotron 3 Ultra ahora, <strong>todos los cronjobs creados desde esta sesión heredarán ese modelo</strong> salvo que pases <code>model: { model: "...", provider: "..." }</code> explícito en el create.
+            </div>
+            <div style="margin-top:1rem; padding:1rem; background:#1f6feb15; border:1px solid #1f6feb40; border-radius:8px; font-size:0.85rem;">
+                <strong>⚠️ Recordatorio operativo (Regla Romina):</strong> Cronjobs <strong>siempre</strong> <code>deliver="origin"</code>. Nunca omitir <code>deliver</code> ni usar <code>"all"</code> sin OK explícito de Pablo. Ver skill <code>klipo-operations</code> references.
+            </div>
+        </section>
+    </div>
+
+    <script>
+        // Tab switching
+        const tabs = document.querySelectorAll('.tab-btn');
+        const panels = document.querySelectorAll('.brief-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+                panels.forEach(p => p.classList.remove('active'));
+
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        // Keyboard navigation
+        tabs.forEach((tab, i) => {
+            tab.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') { tabs[(i+1)%tabs.length].focus(); }
+                if (e.key === 'ArrowLeft') { tabs[(i-1+tabs.length)%tabs.length].focus(); }
+            });
+        });
+    </script>
+</body>
+</html>
