@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klipo — Briefs de Productos</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
+            line-height: 1.7;
+        }
+        .container { max-width: 900px; margin: 0 auto; padding: 2rem 1.5rem; }
+        header {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        h1 { font-size: 1.8rem; font-weight: 700; background: linear-gradient(90deg, #58a6ff, #a371f7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .subtitle { color: #8b949e; margin-top: 0.5rem; font-size: 1rem; }
+
+        /* Product tabs */
+        .tabs { display: flex; gap: 0.4rem; margin-bottom: 2rem; flex-wrap: wrap; }
+        .tab-btn {
+            padding: 0.6rem 1.2rem;
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 8px;
+            color: #8b949e;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+        .tab-btn:hover { border-color: #58a6ff; color: #e6edf3; }
+        .tab-btn.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+
+        /* Brief sections */
+        .brief-panel { display: none; }
+        .brief-panel.active { display: block; animation: fadeIn 0.3s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+        .section {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 10px;
+            padding: 1.25rem;
+            margin-bottom: 1.25rem;
+        }
+        .section h2 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #58a6ff;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .section p { color: #c9d1d9; font-size: 0.95rem; margin-bottom: 0.5rem; }
+        .section ul { margin-left: 1.2rem; color: #c9d1d9; font-size: 0.95rem; }
+        .section li { margin-bottom: 0.35rem; }
+
+        /* Pricing badge */
+        .pricing-badge {
+            display: inline-block;
+            background: #1f6feb20;
+            color: #58a6ff;
+            border: 1px solid #1f6feb40;
+            padding: 0.3rem 0.7rem;
+            border-radius: 6px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        /* Technical terms section */
+        .tech-terms {
+            background: #1f6feb10;
+            border: 1px solid #1f6feb30;
+            border-radius: 10px;
+            padding: 1.25rem;
+            margin-top: 1.5rem;
+        }
+        .tech-terms h2 { color: #a371f7; }
+        .term {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #1f6feb20;
+        }
+        .term:last-child { border-bottom: none; }
+        .term-name { font-weight: 600; color: #a371f7; }
+        .term-def { color: #8b949e; font-size: 0.9rem; text-align: right; max-width: 60%; }
+
+        @media (max-width: 600px) {
+            .container { padding: 1rem; }
+            .tab-btn { padding: 0.5rem 0.8rem; font-size: 0.8rem; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Klipo SpA — Briefs de Productos</h1>
+            <p class="subtitle">4 productos · 5 secciones cada uno · Lenguaje claro + glosario técnico al final</p>
+        </header>
+
+        <nav class="tabs" role="tablist">
+            <button class="tab-btn active" role="tab" data-tab="concerjeria" aria-selected="true">🏢 ConcerjerIA</button>
+            <button class="tab-btn" role="tab" data-tab="booking" aria-selected="false">📅 Booking</button>
+            <button class="tab-btn" role="tab" data-tab="onboarding" aria-selected="false">🚀 Onboarding</button>
+            <button class="tab-btn" role="tab" data-tab="consultoria" aria-selected="false">🧠 Consultoría IA</button>
+        </nav>
+
+        <!-- ========== CONCIERJERIA ========== -->
+        <section class="brief-panel active" id="concerjeria" role="tabpanel">
+            <div class="pricing-badge">Instalación $299.000 CLP + mensualidad según tamaño del negocio</div>
+
+            <article class="section">
+                <h2>🎯 Visión y propósito</h2>
+                <p>ConcerjerIA es una conserjería virtual que atiende 24/7 en edificios, condominios y hoteles. Recibe solicitudes por WhatsApp, Telegram o email, las clasifica automáticamente según el tipo (administración, mantención, seguridad), asigna tiempos de respuesta y avisa al responsable. Nada se pierde, todo queda registrado.</p>
+                <p><strong>Problema que resuelve:</strong> Los condominios pagan guardias nocturnos que a veces duermen o no atienden. Los edificios corporativos no tienen trazabilidad de quién entra y sale. Los hoteles colapsan en check-in y pierden pedidos a room service.</p>
+                <p><strong>Por qué es necesario:</strong> Ahorra 60-80% vs. personal humano nocturno. Da trazabilidad legal para asambleas. Mejora la experiencia de residentes, inquilinos e huéspedes.</p>
+            </article>
+
+            <article class="section">
+                <h2>👥 Público objetivo</h2>
+                <p><strong>¿Quién compra?</strong> Administradores de condominios, gerentes de edificios corporativos, dueños de hoteles.</p>
+                <p><strong>Dolores específicos:</strong></p>
+                <ul>
+                    <li>Condominios: gastan en guardias 24/7 que no siempre responden; no hay registro de visitas ni proveedores</li>
+                    <li>Edificios corporativos: recepción saturada en horarios pico; salas de reunión sin control; proveedores entran sin aviso</li>
+                    <li>Hoteles: recepción colapsada en check-in/out; pedidos a room service se pierden; huéspedes esperan</li>
+                </ul>
+                <p><strong>Necesidades:</strong> Atención 24/7 real, trazabilidad completa, reportes listos para asamblea o gerencia, costo predecible.</p>
+            </article>
+
+            <article class="section">
+                <h2>🏁 Análisis de competencia</h2>
+                <p><strong>Alternativas actuales:</strong></p>
+                <ul>
+                    <li>Guardias físicos / empresas de seguridad: caro, turnos, errores humanos, sin trazabilidad digital</li>
+                    <li>Libros de visitas en papel / Excel: se pierden, no hay alertas, no sirven para auditoría</li>
+                    <li>Software de gestión inmobiliaria (Edifito, ComunidadFeliz, Kastor): buenos para cobro de gastos comunes, débiles en atención de solicitudes y SLA</li>
+                </ul>
+                <p><strong>Qué nos hace únicos:</strong></p>
+                <ul>
+                    <li>Clasificación automática por departamento legal (admin/mantención/seguridad) con IA</li>
+                    <li>SLA contractual por tipo de ticket: respuesta y resolución en tiempos definidos</li>
+                    <li>Reportes mensuales listos para presentar en asamblea o directiva</li>
+                    <li>Multicanal real: WhatsApp + Telegram + Email, no solo un canal</li>
+                </ul>
+            </article>
+
+            <article class="section">
+                <h2>⚙️ Requisitos y funciones</h2>
+                <p><strong>Funciones imprescindibles (MVP):</strong></p>
+                <ul>
+                    <li>Recibir solicitudes por WhatsApp, Telegram y Email</li>
+                    <li>Clasificar automáticamente en 3 categorías: administración, mantención, seguridad</li>
+                    <li>Asignar SLA según categoría (ej. seguridad: 1h respuesta / 4h resolución)</li>
+                    <li>Notificar al responsable por el canal que prefiera</li>
+                    <li>Panel de seguimiento en tiempo real (estado de cada ticket)</li>
+                    <li>Registro de visitas y proveedores (entrada/salida)</li>
+                    <li>Reportes mensuales automáticos: volumen, tiempos, cumplimiento SLA</li>
+                </ul>
+                <p><strong>Características técnicas clave:</strong> IA para clasificación (93% precisión), cola con prioridades, escalación automática si se vence SLA, base de datos propia por cliente.</p>
+            </article>
+
+            <article class="section">
+                <h2>📅 Cronograma y presupuesto</h2>
+                <p><strong>Implementación: 2 a 3 semanas</strong></p>
+                <ul>
+                    <li>Semana 1: Conexión de canales + clasificador IA + base de datos + setup Chatwoot</li>
+                    <li>Semana 2: Motor de SLA + escalación automática + notificaciones multicanal</li>
+                    <li>Semana 3: Panel en tiempo real + reportes mensuales + pruebas + puesta en marcha</li>
+                </ul>
+                <p><strong>Modelo de pago:</strong> 50% al firmar ($149.500 CLP) + 50% contra entrega.</p>
+                <p><strong>Mensualidad:</strong> Variable según tamaño del edificio (departamentos, oficinas, habitaciones). Se define en la reunión de alcance.</p>
+                <p><strong>Incluye:</strong> Hosting, mantenimiento, actualizaciones, soporte. El cliente no necesita servidores ni equipo técnico.</p>
+            </article>
+
+            <!-- Glosario técnico -->
+            <div class="tech-terms">
+                <h2>📚 Glosario técnico</h2>
+                <div class="term"><span class="term-name">SLA</span><span class="term-def">Acuerdo de nivel de servicio: tiempos máximos comprometidos de respuesta y resolución</span></div>
+                <div class="term"><span class="term-name">Chatwoot</span><span class="term-def">Plataforma open source de atención al cliente (como Intercom pero propia)</span></div>
+                <div class="term"><span class="term-name">Webhook</span><span class="term-def">URL que recibe datos automáticamente cuando pasa algo (ej. llega un mensaje)</span></div>
+                <div class="term"><span class="term-name">Clasificador IA</span><span class="term-def">Modelo de lenguaje entrenado para decidir en qué categoría cae cada solicitud</span></div>
+                <div class="term"><span class="term-name">Escalación automática</span><span class="term-def">Si el responsable no responde a tiempo, el sistema avisa al jefe automáticamente</span></div>
+                <div class="term"><span class="term-name">Multi-tenant</span><span class="term-def">Una sola instalación sirve a muchos clientes, cada uno con sus datos aislados</span></div>
+            </div>
+        </section>
+
+        <!-- ========== BOOKING ========== -->
+        <section class="brief-panel" id="booking" role="tabpanel">
+            <div class="pricing-badge">Instalación $299.000 CLP + mensualidad según tamaño del negocio</div>
+
+            <article class="section">
+                <h2>🎯 Visión y propósito</h2>
+                <p>Booking es un sistema de agendamiento de citas que funciona por WhatsApp y web, 24/7. El cliente elige día y hora, el sistema confirma al instante, envía recordatorios automáticos y maneja cancelaciones o cambios sin que nadie llame.</p>
+                <p><strong>Problema que resuelve:</strong> Los no-shows (gente que no avisa y no va) matan la rentabilidad: 15-30% de citas perdidas. La recepcionista humana tiene horario, se equivoca y cuesta caro. La gente quiere reservar a las 23:00 desde el celular.</p>
+                <p><strong>Por qué es necesario:</strong> Recupera 20-30% de ingresos perdidos por no-shows. Elimina 1 recepcionista = $400-600K/mes de ahorro. Vende servicios extra automáticamente ("¿Quiere agregar manicure a su corte?").</p>
+            </article>
+
+            <article class="section">
+                <h2>👥 Público objetivo</h2>
+                <p><strong>¿Quién compra?</strong> Dueños de barberías, peluquerías, centros de estética, clínicas dentales, kinesiólogos, psicólogos, nutricionistas, estudios de yoga/pilates, entrenadores personales.</p>
+                <p><strong>Dolores específicos:</strong></p>
+                <ul>
+                    <li>Salud y belleza: agenda en papel o Google Calendar; pacientes no avisan y pierden el horario</li>
+                    <li>Barberías/estética: recepcionista atiende teléfono mientras corta pelo; errores en horarios</li>
+                    <li>Clínicas/consultorios: varios profesionales, distinta duración por consulta, salas compartidas</li>
+                    <li>Fitness: clases con cupo limitado; lista de espera manual; pagos en efectivo</li>
+                </ul>
+                <p><strong>Necesidades:</strong> Reservas 24/7 sin llamar, recordatorios que la gente vea (WhatsApp), ver la agenda del día de un vistazo, que el sistema venda extras solo.</p>
+            </article>
+
+            <article class="section">
+                <h2>🏁 Análisis de competencia</h2>
+                <p><strong>Alternativas actuales:</strong></p>
+                <ul>
+                    <li>Calendly / Cal.com: buenos pero no tienen WhatsApp nativo en LatAm; recordatorios por email que nadie ve</li>
+                    <li>Agenda en papel / Google Calendar / WhatsApp manual: gratis pero consume horas, errores, no escala</li>
+                    <li>SaaS verticales (AgendaPro, Doctoralia, Treatwell): caros, contratos anuales, datos atrapados, soporte lento</li>
+                </ul>
+                <p><strong>Qué nos hace únicos:</strong></p>
+                <ul>
+                    <li>Nativo de WhatsApp: plantillas aprobadas, recordatorios por el canal que la gente usa</li>
+                    <li>Multi-profesional real: cada uno tiene su agenda, sus tiempos, sus buffers</li>
+                    <li>Lista de espera automática: si se libera un cupo, avisa al siguiente</li>
+                    <li>Upsell IA en el flow: "¿Quiere agregar X a su reserva?"</li>
+                    <li>Precios por uso, no por usuario: paga lo que usa</li>
+                </ul>
+            </article>
+
+            <article class="section">
+                <h2>⚙️ Requisitos y funciones</h2>
+                <p><strong>Funciones imprescindibles (MVP):</strong></p>
+                <ul>
+                    <li>Reservar por WhatsApp y web 24/7</li>
+                    <li>Ver disponibilidad real al instante (sin doble reserva)</li>
+                    <li>Recordatorios automáticos: 24 horas y 1 hora antes por WhatsApp/email</li>
+                    <li>Cancelar o reagendar sin llamar</li>
+                    <li>Historial por cliente: citas pasadas, preferencias, notas</li>
+                    <li>Panel de control: vista día/semana para dueño o admin</li>
+                    <li>Varios profesionales: agendas separadas, buffers configurables</li>
+                </ul>
+                <p><strong>Características técnicas clave:</strong> Sincronía con Google Calendar / Cal.com en tiempo real, detección de intención (reservar/cancelar/consultar/faq), recordatorios programados, panel admin en NocoDB.</p>
+            </article>
+
+            <article class="section">
+                <h2>📅 Cronograma y presupuesto</h2>
+                <p><strong>Implementación: 2 a 3 semanas</strong></p>
+                <ul>
+                    <li>Semana 1: Sincronizar calendario + detector de intención + aprobación plantillas WhatsApp</li>
+                    <li>Semana 2: Recordatorios + cancelar/reagendar + panel admin NocoDB</li>
+                    <li>Semana 3: Casos borde (sobre-reserva, no-show tracking, lista de espera) + pruebas + lanzamiento</li>
+                </ul>
+                <p><strong>Modelo de pago:</strong> 50% al firmar ($149.500 CLP) + 50% contra entrega.</p>
+                <p><strong>Mensualidad:</strong> Variable según volumen de citas y profesionales. Se define en la reunión de alcance.</p>
+                <p><strong>Incluye:</strong> Hosting, mantenimiento, actualizaciones, soporte. Zero-ops para el cliente.</p>
+            </article>
+
+            <div class="tech-terms">
+                <h2>📚 Glosario técnico</h2>
+                <div class="term"><span class="term-name">Free-busy</span><span class="term-def">Consulta al calendario: "¿qué horas están libres?" en tiempo real</span></div>
+                <div class="term"><span class="term-name">Plantilla WhatsApp</span><span class="term-def">Formato pre-aprobado por Meta para enviar mensajes automáticos (recordatorios)</span></div>
+                <div class="term"><span class="term-name">Buffer time</span><span class="term-def">Tiempo extra entre citas para que el profesional respire o prepare la sala</span></div>
+                <div class="term"><span class="term-name">Waitlist</span><span class="term-def">Lista de espera automática: si se cancela, el sistema avisa al siguiente</span></div>
+                <div class="term"><span class="term-name">Upsell IA</span><span class="term-def">El bot sugiere servicios extra durante la reserva según lo que pidió el cliente</span></div>
+                <div class="term"><span class="term-name">No-show</span><span class="term-def">Cliente que reserva pero no asiste ni avisa</span></div>
+            </div>
+        </section>
+
+        <!-- ========== ONBOARDING ========== -->
+        <section class="brief-panel" id="onboarding" role="tabpanel">
+            <div class="pricing-badge">Instalación $299.000 CLP + mensualidad según tamaño del negocio</div>
+
+            <article class="section">
+                <h2>🎯 Visión y propósito</h2>
+                <p>Onboarding es un bot de WhatsApp para emprendedores que venden por redes sociales. Responde 24/7 las preguntas de los clientes, detecta cuándo alguien está listo para comprar y avisa al emprendedor al instante. Además lleva un CRM simple (quién es cada cliente, en qué etapa está) y un ERP básico (cuánto compro, cuánto vendí, si gano o pierdo).</p>
+                <p><strong>Problema que resuelve:</strong> El emprendedor atiende WhatsApp 18 horas al día, no escala, no sabe si gana plata. Pierde ventas por no responder rápido (la intención de compra expira en minutos). No tiene control de stock, costos ni clientes.</p>
+                <p><strong>Por qué es necesario:</strong> Convierte 3 a 5 veces más leads gracias a respuesta instantánea. El ERP le dice por primera vez "estás ganando $X" o "perdiendo $Y". Cuesta lo que 1 pedido mediano al mes; se paga solo con 1 venta extra.</p>
+            </article>
+
+            <article class="section">
+                <h2>👥 Público objetivo</h2>
+                <p><strong>¿Quién compra?</strong> Emprendedores informales y micro-negocios: ropa femenina, artesanías, pastelería/catering, comida casera, tiendas que arrancan en Instagram/WhatsApp.</p>
+                <p><strong>Dolores específicos:</strong></p>
+                <ul>
+                    <li>Textil/moda: clientas preguntan tallas, colores, envíos a toda hora; no hay catálogo ordenado</li>
+                    <li>Artesanía: cada pieza es única; clientes piden fotos, detalles, personalización; responde lento</li>
+                    <li>Comida: pedidos personalizados ("torta para 30 personas, sin gluten, entrega viernes"); se pierden detalles</li>
+                    <li>E-commerce incipiente: venden por stories; no tienen carrito, ni pagos, ni facturación</li>
+                </ul>
+                <p><strong>Necesidades:</strong> Atender 24/7 sin estar pegado al celular, saber cuándo un cliente quiere comprar YA, tener sus clientes ordenados, saber si el negocio da plata.</p>
+            </article>
+
+            <article class="section">
+                <h2>🏁 Análisis de competencia</h2>
+                <p><strong>Alternativas actuales:</strong></p>
+                <ul>
+                    <li>Tiendanube / Jumpseller / Shopify: requieren armar web, subir productos, aprender panel, pagos aparte; no tienen bot WhatsApp ni ERP simple</li>
+                    <li>WhatsApp Business App (gratis): solo respuestas rápidas y catálogo básico; sin IA, sin CRM, sin ERP</li>
+                    <li>Chatbots genéricos (ManyChat, Kommo): caros, complejos, no entienden al emprendedor informal, no dan P&L</li>
+                </ul>
+                <p><strong>Qué nos hace únicos:</strong></p>
+                <ul>
+                    <li>Todo por WhatsApp: cero aprendizaje, el emprendedor ya sabe usarlo</li>
+                    <li>Detecta intención de compra: "quiero esa torta para el viernes" → alerta inmediata al emprendedor</li>
+                    <li>ERP básico real: registra compras y ventas → calcula ganancia/pérdida automático</li>
+                    <li>Catálogo en NocoDB: el emprendedor sube fotos y precios sin saber tecnología</li>
+                    <li>Es el motor de IA de KLIPEA: plataforma web + bot inseparables</li>
+                </ul>
+            </article>
+
+            <article class="section">
+                <h2>⚙️ Requisitos y funciones</h2>
+                <p><strong>Funciones imprescindibles (MVP):</strong></p>
+                <ul>
+                    <li>Bot IA 24/7: responde FAQ (precios, envíos, tallas, ingredientes, tiempos)</li>
+                    <li>Detección de intención de compra: avisa al emprendedor "Cliente X quiere comprar YA"</li>
+                    <li>CRM simple: clientes con estados (Nuevo → Interesado → Cliente → Recurrente)</li>
+                    <li>ERP básico: registro de compras (insumos) y ventas → reporte ganancia/pérdida mensual</li>
+                    <li>Catálogo de productos: fotos, descripción, precio, stock; editable en NocoDB</li>
+                    <li>Integración WhatsApp nativa: todo pasa por ahí</li>
+                </ul>
+                <p><strong>Características técnicas clave:</strong> NLU con few-shot (intents: faq, consulta_producto, señal_compra, pedido, soporte), scoring de confianza para alertas, SQLite embebido por emprendedor + sync a PostgreSQL central, landing generator (Crocoblock/JetEngine) para KLIPEA.</p>
+            </article>
+
+            <article class="section">
+                <h2>📅 Cronograma y presupuesto</h2>
+                <p><strong>Implementación: 2 a 3 semanas</strong></p>
+                <ul>
+                    <li>Semana 1: NLU + webhook WhatsApp + esquema CRM + catálogo NocoDB</li>
+                    <li>Semana 2: Motor de detección de compra + ERP (compras/ventas) + generador de P&L</li>
+                    <li>Semana 3: Generador de landing (KLIPEA) + flujo de onboarding + Beta con Comité Cívico Femenino Santa Cruz</li>
+                </ul>
+                <p><strong>Modelo de pago:</strong> 50% al firmar ($149.500 CLP) + 50% contra entrega.</p>
+                <p><strong>Mensualidad:</strong> Variable según volumen de mensajes y productos. Se define en la reunión de alcance.</p>
+                <p><strong>Incluye:</strong> Hosting, mantenimiento, actualizaciones, soporte. Infraestructura compartida Klipo, datos aislados por emprendedor.</p>
+            </article>
+
+            <div class="tech-terms">
+                <h2>📚 Glosario técnico</h2>
+                <div class="term"><span class="term-name">NLU</span><span class="term-def">Comprensión de lenguaje natural: el bot entiende qué quiere el cliente aunque no use palabras exactas</span></div>
+                <div class="term"><span class="term-name">Few-shot</span><span class="term-def">Entrenar al modelo con pocos ejemplos (5-10) por categoría en lugar de miles</span></div>
+                <div class="term"><span class="term-name">Intents / Intenciones</span><span class="term-def">Categorías de lo que pregunta el cliente: faq, consultar producto, querer comprar, hacer pedido, soporte</span></div>
+                <div class="term"><span class="term-name">Willingness to pay</span><span class="term-def">Señales de que el cliente está listo para pagar (pregunta precio, entrega, "quiero esa")</span></div>
+                <div class="term"><span class="term-name">P&L</span><span class="term-def">Profit & Loss: estado de resultados, ganancias y pérdidas del mes</span></div>
+                <div class="term"><span class="term-name">Multi-tenant aislado</span><span class="term-def">Cada emprendedor tiene su base de datos separada; uno no ve los datos del otro</span></div>
+            </div>
+        </section>
+
+        <!-- ========== CONSULTORÍA IA ========== -->
+        <section class="brief-panel" id="consultoria" role="tabpanel">
+            <div class="pricing-badge">Instalación $299.000 CLP + mensualidad según tamaño del negocio</div>
+
+            <article class="section">
+                <h2>🎯 Visión y propósito</h2>
+                <p>La Consultoría IA es una sesión intensiva de 4 horas donde el equipo de Klipo trabaja con la empresa para descubrir qué procesos pueden automatizarse con IA, y entrega un roadmap escrito, priorizado y accionable. No es charla teórica: es diagnóstico + plan de acción + arquitectura técnica.</p>
+                <p><strong>Problema que resuelve:</strong> La PYME sabe que "hay que hacer algo con IA" pero no sabe QUÉ ni CÓMO. Tienen miedo de invertir en herramientas que nadie usa. Los proveedores venden humo; ellos necesitan un roadmap que puedan ejecutar mañana.</p>
+                <p><strong>Por qué es necesario:</strong> Identifica 5-10 procesos automatizables en 1 sesión. Prioriza por impacto y facilidad: empieza por lo que da plata ya, no en 6 meses. Es la puerta de entrada natural a las Kolmenas (upsell orgánico, no forzado).</p>
+            </article>
+
+            <article class="section">
+                <h2>👥 Público objetivo</h2>
+                <p><strong>¿Quién compra?</strong> Dueños de PYME, gerentes de operaciones, equipos de marketing/ventas, startups, profesionales independientes (contadores, abogados, arquitectos).</p>
+                <p><strong>Dolores específicos:</strong></p>
+                <ul>
+                    <li>PYMEs: "Todos hablan de IA pero no sé por dónde partir"; "Contraté ChatGPT Pro y nadie lo usa"</li>
+                    <li>Equipos marketing/ventas: tareas repetitivas (redes, emails, leads, reportes) que queman horas</li>
+                    <li>Gerentes operaciones: procesos manuales con Excel, papeles, idas y vueltas; quieren optimizar</li>
+                    <li>Startups: necesitan definir su estrategia IA para escalar sin contratar 20 personas</li>
+                </ul>
+                <p><strong>Necesidades:</strong> Entender qué SÍ se puede automatizar hoy, ver herramientas reales (no demos), tener un plan escrito con responsable, plazos y costos, cumplimiento legal (Ley 21.719 datos, Ley 21.595 delitos económicos).</p>
+            </article>
+
+            <article class="section">
+                <h2>🏁 Análisis de competencia</h2>
+                <p><strong>Alternativas actuales:</strong></p>
+                <ul>
+                    <li>Consultoras grandes (Accenture, Deloitte, locales): 2-3 meses, $50-200M, entregan PowerPoints, no arquitectura técnica</li>
+                    <li>Freelancers / "expertos en IA": saben prompts pero no integran a procesos ni entregan roadmap ejecutable</li>
+                    <li>Cursos online / Capacitaciones genéricas: teóricos, no miran TU negocio, no entregan backlog priorizado</li>
+                </ul>
+                <p><strong>Qué nos hace únicos:</strong></p>
+                <ul>
+                    <li>Entregable técnico real: arquitectura (diagrama Mermaid) + backlog en Linear/Jira + estimaciones</li>
+                    <li>Metodología propia: matriz Impacto vs Esfuerzo + checklist compliance legal incluido</li>
+                    <li>Plantillas verticalizadas (20+ industrias): velocidad de entrega 4 horas vs 2 semanas</li>
+                    <li>Gateway a producto: la consultoría califica el lead para Kolmenas (attach rate 40%+)</li>
+                    <li>Demo en vivo con herramientas aplicadas a SU industria, no casos genéricos</li>
+                </ul>
+            </article>
+
+            <article class="section">
+                <h2>⚙️ Requisitos y funciones</h2>
+                <p><strong>Qué incluye la sesión (4 horas):</strong></p>
+                <ul>
+                    <li>Discovery (45 min): mapeo de procesos actuales, herramientas que usan, dolores por área</li>
+                    <li>Panorama IA (30 min): demo de herramientas relevantes para SU industria</li>
+                    <li>Mapeo de oportunidades (60 min): matriz Impacto vs Esfuerzo → Top 5 quick wins</li>
+                    <li>Arquitectura objetivo (45 min): diagrama de cómo se conecta n8n + IA + datos por caso</li>
+                    <li>Roadmap (60 min): backlog priorizado + responsables + timeline + estimación de costos</li>
+                </ul>
+                <p><strong>Entregables escritos:</strong></p>
+                <ul>
+                    <li>Informe ejecutivo (2 páginas) + Roadmap técnico en Notion/GitBook</li>
+                    <li>Diagrama de arquitectura objetivo (Mermaid → PNG + código fuente)</li>
+                    <li>Backlog priorizado en Linear/Jira con estimaciones</li>
+                    <li>Cotización de Kolmenas recomendadas (si aplica)</li>
+                    <li>Checklist compliance: Ley 21.719 (datos personales) + Ley 21.595 (delitos económicos)</li>
+                </ul>
+            </article>
+
+            <article class="section">
+                <h2>📅 Cronograma y presupuesto</h2>
+                <p><strong>Entrega: Inmediata (sesión de 4 horas + documentos en 24-48 hrs)</strong></p>
+                <ul>
+                    <li>Antes: Cuestionario breve (15 min) para preparar la sesión a medida</li>
+                    <li>Día de la sesión: 4 horas (presencial o remoto), equipo Klipo + equipo cliente</li>
+                    <li>Post-sesión: Documentos en Notion/GitBook + diagrama + backlog en 24-48 hrs</li>
+                    <li>Seguimiento: Reunión 30 min a los 15 días para revisar avances</li>
+                </ul>
+                <p><strong>Modelo de pago:</strong> 50% al agendar ($149.500 CLP) + 50% contra entrega de documentos.</p>
+                <p><strong>Mensualidad:</strong> Variable según tamaño de la empresa y alcance del roadmap. Se define en la reunión.</p>
+                <p><strong>Incluye:</strong> Preparación a medida, sesión 4 horas, 4 entregables escritos, checklist legal, reunión de seguimiento.</p>
+            </article>
+
+            <div class="tech-terms">
+                <h2>📚 Glosario técnico</h2>
+                <div class="term"><span class="term-name">n8n</span><span class="term-def">Herramienta visual para automatizar flujos (conecta apps, bases de datos, IA) sin programar</span></div>
+                <div class="term"><span class="term-name">Mermaid</span><span class="term-def">Lenguaje simple para escribir diagramas como código (versionables en Git)</span></div>
+                <div class="term"><span class="term-name">Backlog</span><span class="term-def">Lista ordenada de tareas por prioridad; cada una con responsable, estimación y deadline</span></div>
+                <div class="term"><span class="term-name">Quick wins</span><span class="term-def">Automatizaciones de alto impacto y bajo esfuerzo: se hacen rápido y dan resultado ya</span></div>
+                <div class="term"><span class="term-name">Ley 21.719</span><span class="term-def">Ley chilena de protección de datos personales (vigente dic-2026): consentimiento, derechos ARCO, brechas</span></div>
+                <div class="term"><span class="term-name">Ley 21.595</span><span class="term-def">Ley chilena de delitos económicos: exige Modelo de Prevención de Delitos (MPD) en toda empresa</span></div>
+                <div class="term"><span class="term-name">Attach rate</span><span class="term-def">Porcentaje de clientes de consultoría que después compran una Kolmena (objetivo 40%+)</span></div>
+            </div>
+        </section>
+
+    </div>
+
+    <script>
+        const tabs = document.querySelectorAll('.tab-btn');
+        const panels = document.querySelectorAll('.brief-panel');
+
+        tabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+                panels.forEach(p => p.classList.remove('active'));
+
+                tab.classList.add('active');
+                tab.setAttribute('aria-selected', 'true');
+                document.getElementById(tab.dataset.tab).classList.add('active');
+            });
+        });
+
+        tabs.forEach((tab, i) => {
+            tab.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') tabs[(i+1)%tabs.length].focus();
+                if (e.key === 'ArrowLeft') tabs[(i-1+tabs.length)%tabs.length].focus();
+            });
+        });
+    </script>
+</body>
+</html>
