@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -e
-cd /root/memoriarominaklipo || exit 1
+cd /opt/data/memoriarominaklipo || exit 1
 
 # Set git identity for Romina
 git config user.name "Romina (COO Klipo)"

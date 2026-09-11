@@ -66,7 +66,7 @@ Las notas se linkean entre sí con sintaxis `[[Nota]]`. Por ejemplo:
 **Cada vez que se cree o modifique una nota**, ejecutar inmediatamente:
 
 ```bash
-cd /root/memoriarominaklipo && git add -A && git commit -m "Romina: sync $(date +%F_%T)" --quiet && git push origin main
+cd /opt/data/memoriarominaklipo && git add -A && git commit -m "Romina: sync $(date +%F_%T)" --quiet && git push origin main
 ```
 
 **¿Por qué?** Pablo tiene este repo clonado en su PC con el plugin **Obsidian Git**, que hace pull automático cada 5 min.
