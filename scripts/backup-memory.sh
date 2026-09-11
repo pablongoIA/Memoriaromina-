@@ -3,8 +3,8 @@
 # Runs every night at 10 PM Chile time (04:00 CEST)
 # Only backs up if memory content changed since last backup
 
-HERMES_MEMORY_DIR="/root/.hermes/profiles/romina/memories"
-OBSIDIAN_VAULT="/root/memoriarominaklipo"
+HERMES_MEMORY_DIR="/opt/data/memories"
+OBSIDIAN_VAULT="/opt/data/memoriarominaklipo"
 BACKUP_DIR="$OBSIDIAN_VAULT/romina-memory-backups"
 TIMESTAMP=$(date +%Y-%m-%d)
 CHANGED=0
