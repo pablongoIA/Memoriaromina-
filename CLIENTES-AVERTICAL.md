@@ -14,7 +14,9 @@
 | **Rubro** | Construcción / administración de comunidades |
 | **Escala** | ~**100 comunidades** |
 | **Necesidad** | Manejar la mensajería entre comunidades y con la constructora |
-| **Contacto** | Camilo (consiguió los teléfonos IP) · contacto@avertical.cl |
+| **Contacto** | Camilo Pérez · contacto@avertical.cl |
+| **Facturación** | **Camilo Pérez** |
+| **Fecha objetivo** | **1 octubre 2026** |
 | **Producto** | [[CATALOGO-CONSERJERIA]] (ConserjerIA) |
 
 ---
@@ -27,7 +29,7 @@
 | **Inboxes** | Email #4 · Telegram #2 · **WhatsApp Avertical** #3 (migrando de YCloud → API oficial Meta) |
 | **Clasificador IA** | DeepSeek → RRHH / Operaciones / Contabilidad |
 | **Tickets** | NocoDB + notificación Telegram/Email — [[PROYECTO-CONSERJERIA-TICKETS]] |
-| **Teléfonos IP** | 20× Yealink SIP **T21P E2** (aún sin integrar) |
+| **Teléfonos IP** | 15× Yealink SIP **T21P E2** (conexión aparte) |
 
 ### Agentes en Chatwoot
 
@@ -87,9 +89,9 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 | Agentes Chatwoot | **3 internos** (inicialmente) |
 | SLA | **Sí, requerido** → Enterprise (o SLA propio) |
 | Volumen | **~100 msgs/día** (~3.000/mes, mayormente entrantes) |
-| Teléfonos IP | **20**, uno **por área operativa** (ventas, soporte, finanzas…) |
+| Teléfonos IP | **15**, uno **por área operativa** (conexión aparte) |
 | Instagram | **1 cuenta** |
-| WhatsApp | **1 número central** (ya existe) |
+| WhatsApp | **1 número** (lo registra el cliente en Meta) |
 | VPS | **Contabo** (más barato — Cloud VPS 10: 3 vCPU / 8 GB / $4.95) |
 
 ### Economía con datos reales (3 agentes + SLA)
@@ -145,13 +147,34 @@ Informe con bifurcación de costos + 10 preguntas: `/opt/data/klipo-research/ave
 5. ¿SLA exacto por área (primera respuesta / resolución)?
 6. ¿Nº de agentes definitivos y roles/permisos?
 7. ¿Necesitan SSO/SAML (identidad corporativa)?
-8. ¿20 teléfonos IP: qué áreas y cuántos por área? ¿ya físicos?
+8. ¿15 teléfonos IP: qué áreas y cuántos por área? ¿ya físicos?
 9. ¿Números telefónicos actuales a portar? ¿proveedor/troncal?
 10. ¿Recursos del VPS y si autorizan VPS aparte para el PBX?
 
 ### ⚠️ Nota de migración WhatsApp
 
 El número está hoy en Cloud API vía YCloud. Chatwoot advierte que migrar requiere **Embedded Signup/Coexistence** (no el flujo manual si el número está en la app). Revisar estado exacto en Meta antes de tocar nada.
+
+---
+
+### ✅ SLA sin Enterprise (cómo lo hacemos)
+
+**Chatwoot Community ya mide lo que Avertical pide** (sin pagar, sin otra DB, sin plugin):
+
+| Métrica | Dónde |
+|---------|-------|
+| **Tiempo de primera respuesta** (First Response Time) | Reports → Conversations/Agents (nativo) |
+| **Tiempo de resolución** (Resolution Time) | Reports → Conversations/Agents (nativo) |
+| Por agente / inbox / equipo + export CSV | Reports (nativo) |
+
+**Lo único que NO trae Community es la "meta + alerta"** (SLA policy). Eso lo replicamos nosotros con lo que ya está montado:
+
+1. **Meta por área** → columna `sla_horas` ya existe en NocoDB (tickets).
+2. **Comparar real vs meta** → n8n lee la API de Chatwoot (timestamps) y marca `cumplido/vencido`.
+3. **Alerta si se vence** → n8n envía Telegram/email.
+4. **Dashboard para el gerente** → NocoDB (ya conectado) o reporte HTML/PDF automático.
+
+**¿Otra base de datos?** No — reutilizamos NocoDB. **¿Plugin GitHub?** No.
 
 ---
 
