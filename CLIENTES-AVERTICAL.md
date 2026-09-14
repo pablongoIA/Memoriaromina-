@@ -103,6 +103,16 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 **Licencia Chatwoot Enterprise:** 3 × $99 = $297/mes (~$282K CLP) — la pieza más cara.
 **WhatsApp:** ~$20 USD/mes (casi todo Service gratis).
 
+### 💰 Licencias Chatwoot (¿cuántas necesitamos?)
+
+| Modelo | 3 agentes | 6 agentes | Límite |
+|--------|-----------|-----------|--------|
+| Community (self-hosted) | $0 | $0 | **Sin límite** |
+| Premium ($19/agente) | $57 | $114 | Por agente |
+| Enterprise ($99/agente) | $297 | $594 | Por agente |
+
+**Respuesta clave:** en plan pagado **no existe "una licencia y el resto gratis"** (Chatwoot cobra por asiento). Pero **Community es gratis y sin límite de agentes** → si aceptamos SLA propio (ya en NocoDB/n8n), son **$0 de licencia** para cualquier cantidad de usuarios. Pagar solo si exigen **SLA nativo / SSO**.
+
 ### Pendientes de cotización
 
 - Verificación de Meta (Business Manager) para la WhatsApp Cloud API directa
