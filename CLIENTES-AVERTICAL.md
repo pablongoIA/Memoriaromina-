@@ -167,14 +167,13 @@ El número está hoy en Cloud API vía YCloud. Chatwoot advierte que migrar requ
 | **Tiempo de resolución** (Resolution Time) | Reports → Conversations/Agents (nativo) |
 | Por agente / inbox / equipo + export CSV | Reports (nativo) |
 
-**Lo único que NO trae Community es la "meta + alerta"** (SLA policy). Eso lo replicamos nosotros con lo que ya está montado:
+**Lo único que NO trae Community es la "meta + alerta"** (SLA policy). Eso hay que **implementarlo desde cero** — la base NocoDB y el workflow n8n del SLA solo están **documentados en el vault, NO están corriendo**. Qué hay que construir:
 
-1. **Meta por área** → columna `sla_horas` ya existe en NocoDB (tickets).
-2. **Comparar real vs meta** → n8n lee la API de Chatwoot (timestamps) y marca `cumplido/vencido`.
-3. **Alerta si se vence** → n8n envía Telegram/email.
-4. **Dashboard para el gerente** → NocoDB (ya conectado) o reporte HTML/PDF automático.
+1. **Base de tickets** (NocoDB) → hay que levantarla (columnas: id, conversation_id, área, meta_respuesta, meta_resolucion, abierto_en, primera_respuesta_en, resuelto_en, estado_sla).
+2. **Workflow n8n** → escucha webhooks de Chatwoot (`message_created`, `conversation_resolved`), registra los 3 timestamps, compara contra meta, alerta por Telegram/email.
+3. **Dashboard/reporte** para el gerente.
 
-**¿Otra base de datos?** No — reutilizamos NocoDB. **¿Plugin GitHub?** No.
+**¿Otra base de datos?** Sí, hace falta una — recomendamos **NocoDB** (visual, ya documentada, sirve de base y de pantalla para el gerente). **¿Plugin GitHub?** No.
 
 ---
 
