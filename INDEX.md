@@ -35,6 +35,7 @@
 
 | Archivo | Descripción |
 |---------|-------------|
+| [🏗️ CLIENTES-AVERTICAL.md](./CLIENTES-AVERTICAL.md) | Constructora Avertical — ConserjerIA, ~100 comunidades, WhatsApp/IG/IP |
 | [💈 CLIENTES-BARBERIA.md](./CLIENTES-BARBERIA.md) | Cliente Barbería — automatización de citas |
 | [🍣 CLIENTES-SUSHI-KDS.md](./CLIENTES-SUSHI-KDS.md) | Cliente Sushi + KDS Cocina |
 | [⏳ CLIENTES-CAMILO-PENDIENTE.md](./CLIENTES-CAMILO-PENDIENTE.md) | Cliente Camilo — en gestión/pendiente |
@@ -136,11 +137,11 @@
 
 | Métrica | Valor |
 |---------|-------|
-| 📄 Notas de contenido | **41** |
-| 📁 Archivos totales (con INDEX + manifiesto) | **43** |
+| 📄 Notas de contenido | **42** |
+| 📁 Archivos totales (con INDEX + manifiesto) | **44** |
 | 🗂️ Categorías | **11** |
 | 👥 Fichas de equipo | **6** |
-| 🤝 Clientes | **3** |
+| 🤝 Clientes | **4** |
 | 📦 Productos en catálogo | **4 activos** (+2 personales, +1 obsoleto) |
 | 🎯 Proyectos | **3** |
 

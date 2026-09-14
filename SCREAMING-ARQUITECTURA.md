@@ -21,6 +21,7 @@
 | `EQUIPO-FERNANDA-ASISTENTE.md` | Fernanda AI Agent |
 | `EQUIPO-CONSERJERIA-BOT.md` | ConserjerIA y su workflow |
 | `EQUIPO-PABLONGO-PERFIL.md` | Perfil pablongo |
+| `CLIENTES-AVERTICAL.md` | Constructora Avertical — ConserjerIA, WhatsApp/IG/IP |
 | `CLIENTES-BARBERIA.md` | Cliente Barbería |
 | `CLIENTES-SUSHI-KDS.md` | Cliente Sushi + KDS |
 | `CLIENTES-CAMILO-PENDIENTE.md` | Cliente Camilo (pendiente) |
