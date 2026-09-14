@@ -113,6 +113,9 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 
 **Respuesta clave:** en plan pagado **no existe "una licencia y el resto gratis"** (Chatwoot cobra por asiento). Pero **Community es gratis y sin límite de agentes** → si aceptamos SLA propio (ya en NocoDB/n8n), son **$0 de licencia** para cualquier cantidad de usuarios. Pagar solo si exigen **SLA nativo / SSO**.
 
+**Caso "solo pagar 1 (el gerente) y el resto empleados gratis":** ❌ NO se puede. La licencia Enterprise cubre **todos los asientos** ("the correct number of user seats") y sus features (SLA) son **globales de la instalación** — no se activa solo para un usuario. 6 usuarios = $594/mes.
+**Solución:** el gerente NO necesita Enterprise. Le damos **dashboard propio + reportes SLA por email** desde nuestra capa → Chatwoot en **Community ($0)** para los empleados.
+
 ### Pendientes de cotización
 
 - Verificación de Meta (Business Manager) para la WhatsApp Cloud API directa
