@@ -112,6 +112,36 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 
 ---
 
+### ✅ Factibilidad verificada (docs oficiales)
+
+| Canal | ¿Se conecta a Chatwoot? | Método |
+|-------|------------------------|--------|
+| WhatsApp Cloud API (Meta) | ✅ Sí (nativo) | Embedded Signup o Manual (Phone Number ID + WABA ID + token) |
+| Instagram (1 cuenta) | ✅ Sí (nativo, v4.1+) | Instagram Business Login + app Meta + review |
+| Email + Telegram | ✅ Ya activo | Inboxes #4 y #2 |
+| **20 teléfonos IP SIP** | ❌ **No** | Requieren PBX aparte (SIP/Asterisk no soportado) → **cotización separada** |
+
+Informe con bifurcación de costos + 10 preguntas: `/opt/data/klipo-research/avertical-factibilidad-costos.html`
+
+### ❗ 10 preguntas vitales (para cerrar cotización)
+
+1. ¿1 número WhatsApp central o uno por comunidad? ¿cuántos?
+2. ¿Estado del número: app WhatsApp Business o ya en Cloud API (YCloud)?
+3. ¿Titular del Meta Business Manager: Avertical o Klipo?
+4. ¿Volumen real de mensajes/mes y % iniciado por la empresa?
+5. ¿SLA exacto por área (primera respuesta / resolución)?
+6. ¿Nº de agentes definitivos y roles/permisos?
+7. ¿Necesitan SSO/SAML (identidad corporativa)?
+8. ¿20 teléfonos IP: qué áreas y cuántos por área? ¿ya físicos?
+9. ¿Números telefónicos actuales a portar? ¿proveedor/troncal?
+10. ¿Recursos del VPS y si autorizan VPS aparte para el PBX?
+
+### ⚠️ Nota de migración WhatsApp
+
+El número está hoy en Cloud API vía YCloud. Chatwoot advierte que migrar requiere **Embedded Signup/Coexistence** (no el flujo manual si el número está en la app). Revisar estado exacto en Meta antes de tocar nada.
+
+---
+
 ## 🔗 Enlaces del vault
 
 - [[CATALOGO-CONSERJERIA]] — Producto ConserjerIA
