@@ -80,15 +80,35 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 | Twilio recibir llamada | $0.0107 USD/min |
 | 3CX (PBX 20 usuarios) | ~$195 USD/mes (FreePBX = gratis) |
 
-### Preguntas abiertas (pendientes con Pablo/Avertical)
+### Datos confirmados (11 Sep 2026)
 
-1. Nº de usuarios/agentes de Chatwoot
-2. ¿SLA / SSO / auditoría? (define plan)
-3. Volumen mensual de WhatsApp (marketing vs service)
-4. Teléfonos IP: ¿oficina central o conserjerías por comunidad?
-5. Instagram: ¿1 cuenta o por comunidad?
-6. WhatsApp: ¿número central o por comunidad?
-7. Recursos del VPS
+| Dato | Valor |
+|------|-------|
+| Agentes Chatwoot | **3 internos** (inicialmente) |
+| SLA | **Sí, requerido** → Enterprise (o SLA propio) |
+| Volumen | **~100 msgs/día** (~3.000/mes, mayormente entrantes) |
+| Teléfonos IP | **20**, uno **por área operativa** (ventas, soporte, finanzas…) |
+| Instagram | **1 cuenta** |
+| WhatsApp | **1 número central** (ya existe) |
+| VPS | **Contabo** (más barato — Cloud VPS 10: 3 vCPU / 8 GB / $4.95) |
+
+### Economía con datos reales (3 agentes + SLA)
+
+| Escenario | Insumos/mes (CLP) | Margen a $1M |
+|-----------|-------------------|--------------|
+| Enterprise (SLA nativo) · 3 agentes | ~$306.000 | ~69% ✅ |
+| Premium + SLA propio · 3 agentes | ~$78.000 | ~92% ✅ |
+| Enterprise + Telefonía IP | ~$330.000 | ~67% ✅ |
+
+**Licencia Chatwoot Enterprise:** 3 × $99 = $297/mes (~$282K CLP) — la pieza más cara.
+**WhatsApp:** ~$20 USD/mes (casi todo Service gratis).
+
+### Pendientes de cotización
+
+- Margen de YCloud sobre tarifas Meta
+- Troncal SIP chilena (proveedor local)
+- Costo de implementación de telefonía (20 Yealink + puente PBX↔Chatwoot)
+- Confirmar si el VPS Contabo actual tiene ≥8 GB (o sumar VPS para PBX)
 
 ---
 
