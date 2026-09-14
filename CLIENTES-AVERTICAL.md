@@ -24,7 +24,7 @@
 | Componente | Detalle |
 |-----------|---------|
 | **Chatwoot** | Self-hosted en EasyPanel (cuenta #2) — [[INFRA-CHATWOOT]] |
-| **Inboxes** | Email #4 · Telegram #2 · **WhatsApp Avertical** #3 (vía YCloud) |
+| **Inboxes** | Email #4 · Telegram #2 · **WhatsApp Avertical** #3 (migrando de YCloud → API oficial Meta) |
 | **Clasificador IA** | DeepSeek → RRHH / Operaciones / Contabilidad |
 | **Tickets** | NocoDB + notificación Telegram/Email — [[PROYECTO-CONSERJERIA-TICKETS]] |
 | **Teléfonos IP** | 20× Yealink SIP **T21P E2** (aún sin integrar) |
@@ -56,7 +56,7 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 
 | Tema | Conclusión |
 |------|-----------|
-| **WhatsApp** | ✅ Ya funciona (YCloud). Cobro **por mensaje** (Meta): Marketing $0.0889 · Utility $0.0200 · Service **gratis** (ventana 24h) |
+| **WhatsApp** | ✅ Migrando a **API oficial de Meta directa** (sin BSP/YCloud). Cobro **por mensaje**: Marketing $0.0889 · Utility $0.0200 · Service **gratis** (ventana 24h) |
 | **Instagram** | ✅ Viable. Requiere cuenta Business + app Meta verificada (tarda). Método: Instagram Business Login (v4.1+) |
 | **Teléfonos IP (Yealink SIP)** | ❌ **NO se conectan a Chatwoot** — Chatwoot no soporta SIP/Asterisk (issue #7855 rechazado). Requieren PBX aparte (FreePBX/3CX) + troncal SIP + puente custom |
 | **Voz Chatwoot** | Existe pero es softphone en navegador (Twilio/WhatsApp Calling), de pago — no deskphones |
@@ -105,7 +105,7 @@ Informe completo: `/opt/data/klipo-research/informe-avertical-chatwoot.html`
 
 ### Pendientes de cotización
 
-- Margen de YCloud sobre tarifas Meta
+- Verificación de Meta (Business Manager) para la WhatsApp Cloud API directa
 - Troncal SIP chilena (proveedor local)
 - Costo de implementación de telefonía (20 Yealink + puente PBX↔Chatwoot)
 - Confirmar si el VPS Contabo actual tiene ≥8 GB (o sumar VPS para PBX)
