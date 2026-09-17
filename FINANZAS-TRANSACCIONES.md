@@ -1,7 +1,7 @@
 # 💰 Finanzas Klipo — Registro de Transacciones
 
 > **Archivo Excel:** [Finanzas_Klipo.xlsx](https://klipo-my.sharepoint.com/:x:/g/personal/phenriquez_klipo_org/IQCHTN6GUgr4TaI5EyO4fjnIAUi5tFjZeLJwBvN0wcjphIM) (OneDrive)
-> **Actualizado:** 2026-07-09
+> **Actualizado:** 2026-09-11
 > **Registrado por:** Romina 🤖
 > **N8n Workflow:** `klipo-finanzas-excel` — webhook determinista
 
@@ -38,6 +38,16 @@
 
 ---
 
+## 📊 Septiembre 2026
+
+### Gastos
+| Fecha | Concepto | Categoría | Monto | Moneda | Método | Notas |
+|-------|----------|-----------|-------|--------|--------|-------|
+| 2026-09-11 | Pago de impuestos | Impuestos | 50.362 | CLP | — | Impuestos |
+| 2026-09-11 | Maribel Loncomilla | Operaciones | 15.000 | CLP | Transferencia | Pago contadora |
+
+---
+
 ## 📋 Categorías
 
 | Categoría | Tipo | Descripción |
@@ -46,6 +56,7 @@
 | SaaS | Gasto | APIs y suscripciones (DeepSeek, OpenRouter, etc.) |
 | Marketing | Gasto | Anuncios Facebook, WSP Business, contenido |
 | Operaciones | Gasto | Contadora (Maribel), comisiones banco, transferencias |
+| Impuestos | Gasto | Pago de impuestos (SII, IVA, etc.) |
 | Reembolso | Ingreso | Ajustes y devoluciones del banco |
 | Consultoría IA | Ingreso | Consultoría one-shot $60.000 CLP |
 | Kolmena mensual | Ingreso | Agente empresarial $300.000 CLP/mes |
