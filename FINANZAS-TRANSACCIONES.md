@@ -46,6 +46,12 @@
 | 2026-09-11 | Pago de impuestos | Impuestos | 50.362 | CLP | — | Impuestos |
 | 2026-09-11 | Maribel Loncomilla | Operaciones | 15.000 | CLP | Transferencia | Pago contadora |
 
+### Ingresos
+| Fecha | Concepto | Categoría | Monto | Moneda | Método | Notas |
+|-------|----------|-----------|-------|--------|--------|-------|
+| 2026-09-11 | Aporte de Germán | Aporte socios | 30.000 | CLP | Transferencia | Aporte de capital founder |
+| 2026-09-11 | Aporte de Pablo | Aporte socios | 30.000 | CLP | Transferencia | Aporte de capital founder |
+
 ---
 
 ## 📋 Categorías
@@ -57,6 +63,7 @@
 | Marketing | Gasto | Anuncios Facebook, WSP Business, contenido |
 | Operaciones | Gasto | Contadora (Maribel), comisiones banco, transferencias |
 | Impuestos | Gasto | Pago de impuestos (SII, IVA, etc.) |
+| Aporte socios | Ingreso | Aportes de capital de los founders |
 | Reembolso | Ingreso | Ajustes y devoluciones del banco |
 | Consultoría IA | Ingreso | Consultoría one-shot $60.000 CLP |
 | Kolmena mensual | Ingreso | Agente empresarial $300.000 CLP/mes |
